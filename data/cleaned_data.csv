@@ -1,0 +1,1001 @@
+Date,TL_Name,Associate_Name,Associate_ID,Candidate_Name,Candidate_ID,Lead_Source,Outcome,Conversion_Date,Payment_Due_Date,Amount,Month,Month_Number,Conversion_Days
+2025-01-01,Aman Verma,Priya Khanna,HTPRKH2,Ayush Reddy,AR_Lead101,Walk-in,Not Converted,,,,January,1,
+2025-01-01,Dev Malhotra,Neha Verma,HTNEVE2,Tanya Verma,TV_Lead102,LinkedIn,In Progress,,,,January,1,
+2025-01-01,Arpit Khanna,Rahul Mehta,HTRAME1,Ayush Nair,AN_Lead103,Referral,Not Converted,,,,January,1,
+2025-01-01,Arpit Khanna,Sneha Kapoor,HTSNKA2,Rohan Kapoor,RK_Lead104,Company Website,In Progress,,,,January,1,
+2025-01-01,Riya Sharma,Karan Malhotra,HTKAMA1,Aditya Nair,AN_Lead105,Walk-in,Converted,2025-01-15,2025-01-25,500.0,January,1,14.0
+2025-02-01,Dev Malhotra,Amit Shah,HTAMSH1,Diya Kulkarni,DK_Lead106,Referral,Converted,2025-01-16,2025-01-26,750.0,February,2,-16.0
+2025-01-02,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ayush Desai,AD_Lead107,Naukri,Converted,2025-01-14,2025-01-24,800.0,January,1,12.0
+2025-01-02,Riya Sharma,Karan Malhotra,HTKAMA1,Ira Menon,IM_Lead108,Consultancy,In Progress,,,,January,1,
+2025-01-02,Dev Malhotra,Rohit Bansal,HTROBA3,Aisha Mehta,AM_Lead109,LinkedIn,In Progress,,,,January,1,
+2025-01-02,Aman Verma,Priya Khanna,HTPRKH2,Tanvi Iyer,TI_Lead110,LinkedIn,Converted,2025-01-15,2025-01-25,700.0,January,1,13.0
+2025-01-03,Arpit Khanna,Pooja Nair,HTPONA4,Aarav Jain,AJ_Lead111,Consultancy,Converted,2025-01-13,2025-01-23,750.0,January,1,10.0
+2025-03-01,Aman Verma,Priya Khanna,HTPRKH2,Navya Kapoor,NK_Lead112,Referral,Not Converted,,,,March,3,
+2025-01-03,Arpit Khanna,Pooja Nair,HTPONA4,Tanvi Gupta,TG_Lead113,LinkedIn,Converted,2025-01-18,2025-01-28,1000.0,January,1,15.0
+2025-01-03,Aman Verma,Priya Khanna,HTPRKH2,Tanya Jain,TJ_Lead114,LinkedIn,Converted,2025-01-13,2025-01-23,850.0,January,1,10.0
+2025-01-04,Arpit Khanna,Pooja Nair,HTPONA4,Rohan Tiwari,RT_Lead115,Referral,Not Converted,,,,January,1,
+2025-01-04,Priya Singh,Anjali Desai,HTANDE4,Kunal Mehta,KM_Lead116,Naukri,Converted,2025-01-15,2025-01-25,1000.0,January,1,11.0
+2025-01-06,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Joshi,AJ_Lead117,LinkedIn,Converted,2025-01-14,2025-01-24,1000.0,January,1,8.0
+2025-01-06,Riya Sharma,Aditya Joshi,HTADJO3,Ira Saxena,IS_Lead118,Referral,Not Converted,,,,January,1,
+2025-01-06,Dev Malhotra,Amit Shah,HTAMSH1,Priyanka Bose,PB_Lead119,Referral,In Progress,,,,January,1,
+2025-06-01,Riya Sharma,Aditya Joshi,HTADJO3,Tanya Menon,TM_Lead120,Naukri,Converted,2025-01-17,2025-01-27,900.0,June,6,-135.0
+2025-01-06,Arpit Khanna,Pooja Nair,HTPONA4,Ira Bose,IB_Lead121,Naukri,Not Converted,,,,January,1,
+2025-01-07,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ishaan Yadav,IY_Lead122,Consultancy,Converted,2025-01-11,2025-01-21,800.0,January,1,4.0
+2025-01-07,Arpit Khanna,Vikas Arora,HTVIAR3,Shreya Reddy,SR_Lead123,LinkedIn,Converted,2025-01-13,2025-01-23,750.0,January,1,6.0
+2025-01-07,Dev Malhotra,Rohit Bansal,HTROBA3,Vivaan Sharma,VS_Lead124,LinkedIn,Converted,2025-01-20,2025-01-30,800.0,January,1,13.0
+2025-01-07,Arpit Khanna,Sneha Kapoor,HTSNKA2,Myra Khan,MK_Lead125,LinkedIn,Converted,2025-01-17,2025-01-27,850.0,January,1,10.0
+2025-08-01,Dev Malhotra,Amit Shah,HTAMSH1,Sai Chatterjee,SC_Lead126,Naukri,Converted,2025-01-21,2025-01-31,500.0,August,8,-192.0
+2025-01-08,Riya Sharma,Karan Malhotra,HTKAMA1,Harsh Mehta,HM_Lead127,Consultancy,Converted,2025-01-11,2025-01-21,700.0,January,1,3.0
+2025-01-08,Dev Malhotra,Neha Verma,HTNEVE2,Saanvi Jain,SJ_Lead128,Company Website,Not Converted,,,,January,1,
+2025-01-08,Riya Sharma,Karan Malhotra,HTKAMA1,Nikhil Chatterjee,NC_Lead129,LinkedIn,Converted,2025-01-21,2025-01-31,1000.0,January,1,13.0
+2025-01-08,Aman Verma,Priya Khanna,HTPRKH2,Vihaan Kapoor,VK_Lead130,Referral,Converted,2025-01-22,2025-02-01,900.0,January,1,14.0
+2025-01-09,Arpit Khanna,Rahul Mehta,HTRAME1,Ishaan Joshi,IJ_Lead131,Referral,Converted,2025-01-24,2025-02-03,650.0,January,1,15.0
+2025-09-01,Priya Singh,Deepak Yadav,HTDEYA3,Riya Desai,RD_Lead132,Company Website,Not Converted,,,,September,9,
+2025-01-09,Priya Singh,Kavya Menon,HTKAME2,Aisha Singh,AS_Lead133,Company Website,Converted,2025-01-21,2025-01-31,1000.0,January,1,12.0
+2025-01-09,Arpit Khanna,Pooja Nair,HTPONA4,Siddharth Nair,SN_Lead134,LinkedIn,Converted,2025-01-17,2025-01-27,550.0,January,1,8.0
+2025-01-10,Arpit Khanna,Pooja Nair,HTPONA4,Krishna Jain,KJ_Lead135,Naukri,Not Converted,,,,January,1,
+2025-01-10,Riya Sharma,Karan Malhotra,HTKAMA1,Kabir Iyer,KI_Lead136,LinkedIn,Not Converted,,,,January,1,
+2025-01-10,Arpit Khanna,Sneha Kapoor,HTSNKA2,Riya Pandey,RP_Lead137,Consultancy,Converted,2025-01-15,2025-01-25,650.0,January,1,5.0
+2025-10-01,Priya Singh,Deepak Yadav,HTDEYA3,Mohit Sharma,MS_Lead138,Consultancy,Converted,2025-01-21,2025-01-31,850.0,October,10,-253.0
+2025-01-13,Priya Singh,Anjali Desai,HTANDE4,Arjun Khan,AK_Lead139,Consultancy,In Progress,,,,January,1,
+2025-01-13,Arpit Khanna,Vikas Arora,HTVIAR3,Pooja Jain,PJ_Lead140,LinkedIn,Not Converted,,,,January,1,
+2025-01-13,Dev Malhotra,Rohit Bansal,HTROBA3,Aditya Chatterjee,AC_Lead141,Referral,In Progress,,,,January,1,
+2025-01-13,Riya Sharma,Megha Iyer,HTMEIY4,Meher Pandey,MP_Lead142,Referral,Not Converted,,,,January,1,
+2025-01-13,Arpit Khanna,Pooja Nair,HTPONA4,Neha Sharma,NS_Lead143,Referral,Converted,2025-01-25,2025-02-04,950.0,January,1,12.0
+2025-01-14,Dev Malhotra,Amit Shah,HTAMSH1,Ira Malhotra,IM_Lead144,Consultancy,In Progress,,,,January,1,
+2025-01-14,Priya Singh,Deepak Yadav,HTDEYA3,Ritika Joshi,RJ_Lead145,Naukri,Converted,2025-01-24,2025-02-03,700.0,January,1,10.0
+2025-01-14,Dev Malhotra,Neha Verma,HTNEVE2,Rohan Sharma,RS_Lead146,Referral,Converted,2025-01-28,2025-02-07,650.0,January,1,14.0
+2025-01-14,Arpit Khanna,Rahul Mehta,HTRAME1,Sai Mehta,SM_Lead147,Company Website,In Progress,,,,January,1,
+2025-01-15,Dev Malhotra,Rohit Bansal,HTROBA3,Riya Bose,RB_Lead148,Referral,Converted,2025-01-22,2025-02-01,950.0,January,1,7.0
+2025-01-15,Dev Malhotra,Neha Verma,HTNEVE2,Sara Malhotra,SM_Lead149,LinkedIn,Converted,2025-01-30,2025-02-09,500.0,January,1,15.0
+2025-01-15,Arpit Khanna,Pooja Nair,HTPONA4,Muskan Jain,MJ_Lead150,Consultancy,Converted,2025-01-20,2025-01-30,1000.0,January,1,5.0
+2025-01-15,Arpit Khanna,Pooja Nair,HTPONA4,Mohit Kapoor,MK_Lead151,Consultancy,Converted,2025-01-28,2025-02-07,600.0,January,1,13.0
+2025-01-15,Riya Sharma,Aditya Joshi,HTADJO3,Mohit Nair,MN_Lead152,Naukri,Converted,2025-01-22,2025-02-01,650.0,January,1,7.0
+2025-01-16,Dev Malhotra,Neha Verma,HTNEVE2,Varun Chatterjee,VC_Lead153,Referral,Converted,2025-01-27,2025-02-06,500.0,January,1,11.0
+2025-01-16,Arpit Khanna,Rahul Mehta,HTRAME1,Arjun Menon,AM_Lead154,Consultancy,Converted,2025-01-26,2025-02-05,650.0,January,1,10.0
+2025-01-16,Dev Malhotra,Amit Shah,HTAMSH1,Ritika Tiwari,RT_Lead155,Referral,Converted,2025-01-28,2025-02-07,750.0,January,1,12.0
+2025-01-16,Priya Singh,Kavya Menon,HTKAME2,Nikhil Bose,NB_Lead156,LinkedIn,Converted,2025-01-25,2025-02-04,550.0,January,1,9.0
+2025-01-17,Arpit Khanna,Sneha Kapoor,HTSNKA2,Muskan Iyer,MI_Lead157,LinkedIn,Converted,2025-01-27,2025-02-06,600.0,January,1,10.0
+2025-01-17,Riya Sharma,Karan Malhotra,HTKAMA1,Muskan Bose,MB_Lead158,Naukri,Converted,2025-01-26,2025-02-05,750.0,January,1,9.0
+2025-01-17,Riya Sharma,Karan Malhotra,HTKAMA1,Saanvi Arora,SA_Lead159,Referral,Converted,2025-01-30,2025-02-09,850.0,January,1,13.0
+2025-01-17,Arpit Khanna,Vikas Arora,HTVIAR3,Saanvi Bose,SB_Lead160,Company Website,Converted,2025-01-27,2025-02-06,750.0,January,1,10.0
+2025-01-17,Dev Malhotra,Neha Verma,HTNEVE2,Aisha Sharma,AS_Lead161,Referral,Converted,2025-01-22,2025-02-01,1000.0,January,1,5.0
+2025-01-20,Riya Sharma,Karan Malhotra,HTKAMA1,Nikhil Jain,NJ_Lead162,LinkedIn,Converted,2025-01-24,2025-02-03,600.0,January,1,4.0
+2025-01-20,Priya Singh,Anjali Desai,HTANDE4,Mohit Das,MD_Lead163,Company Website,Converted,2025-01-29,2025-02-08,800.0,January,1,9.0
+2025-01-20,Riya Sharma,Megha Iyer,HTMEIY4,Kunal Menon,KM_Lead164,Company Website,Converted,2025-02-04,2025-02-14,650.0,January,1,15.0
+2025-01-20,Priya Singh,Deepak Yadav,HTDEYA3,Ananya Yadav,AY_Lead165,Naukri,In Progress,,,,January,1,
+2025-01-21,Dev Malhotra,Neha Verma,HTNEVE2,Ritika Kulkarni,RK_Lead166,Walk-in,Not Converted,,,,January,1,
+2025-01-21,Arpit Khanna,Pooja Nair,HTPONA4,Navya Mehta,NM_Lead167,Company Website,In Progress,,,,January,1,
+2025-01-21,Arpit Khanna,Rahul Mehta,HTRAME1,Muskan Chatterjee,MC_Lead168,Naukri,Converted,2025-01-26,2025-02-05,600.0,January,1,5.0
+2025-01-21,Priya Singh,Deepak Yadav,HTDEYA3,Diya Mehta,DM_Lead169,Naukri,Converted,2025-01-25,2025-02-04,1000.0,January,1,4.0
+2025-01-21,Dev Malhotra,Amit Shah,HTAMSH1,Pooja Chatterjee,PC_Lead170,Naukri,Converted,2025-02-04,2025-02-14,500.0,January,1,14.0
+2025-01-22,Riya Sharma,Aditya Joshi,HTADJO3,Vivaan Iyer,VI_Lead171,LinkedIn,Converted,2025-02-03,2025-02-13,900.0,January,1,12.0
+2025-01-22,Dev Malhotra,Neha Verma,HTNEVE2,Tanvi Das,TD_Lead172,LinkedIn,Converted,2025-02-06,2025-02-16,500.0,January,1,15.0
+2025-01-22,Aman Verma,Nitin Agarwal,HTNIAG3,Saanvi Kapoor,SK_Lead173,LinkedIn,Converted,2025-01-28,2025-02-07,800.0,January,1,6.0
+2025-01-22,Arpit Khanna,Rahul Mehta,HTRAME1,Vihaan Singh,VS_Lead174,Consultancy,Converted,2025-02-02,2025-02-12,900.0,January,1,11.0
+2025-01-23,Aman Verma,Nitin Agarwal,HTNIAG3,Vihaan Pandey,VP_Lead175,Walk-in,Converted,2025-02-02,2025-02-12,900.0,January,1,10.0
+2025-01-23,Dev Malhotra,Amit Shah,HTAMSH1,Navya Iyer,NI_Lead176,Consultancy,Converted,2025-02-03,2025-02-13,950.0,January,1,11.0
+2025-01-23,Dev Malhotra,Neha Verma,HTNEVE2,Aditya Jain,AJ_Lead177,LinkedIn,Not Converted,,,,January,1,
+2025-01-23,Priya Singh,Arjun Reddy,HTARRE1,Kabir Saxena,KS_Lead178,Walk-in,Converted,2025-01-27,2025-02-06,550.0,January,1,4.0
+2025-01-23,Arpit Khanna,Rahul Mehta,HTRAME1,Shreya Mehta,SM_Lead179,Consultancy,Converted,2025-01-29,2025-02-08,850.0,January,1,6.0
+2025-01-24,Dev Malhotra,Neha Verma,HTNEVE2,Navya Das,ND_Lead180,Referral,In Progress,,,,January,1,
+2025-01-24,Dev Malhotra,Amit Shah,HTAMSH1,Sai Das,SD_Lead181,Consultancy,Converted,2025-01-28,2025-02-07,800.0,January,1,4.0
+2025-01-24,Arpit Khanna,Vikas Arora,HTVIAR3,Shreya Sharma,SS_Lead182,Referral,Converted,2025-02-05,2025-02-15,800.0,January,1,12.0
+2025-01-24,Priya Singh,Kavya Menon,HTKAME2,Diya Kapoor,DK_Lead183,Walk-in,Converted,2025-02-01,2025-02-11,850.0,January,1,8.0
+2025-01-27,Arpit Khanna,Pooja Nair,HTPONA4,Pooja Bose,PB_Lead184,Naukri,Converted,2025-02-06,2025-02-16,850.0,January,1,10.0
+2025-01-27,Dev Malhotra,Neha Verma,HTNEVE2,Mohit Mehta,MM_Lead185,Company Website,Not Converted,,,,January,1,
+2025-01-27,Priya Singh,Deepak Yadav,HTDEYA3,Ayush Mehta,AM_Lead186,Consultancy,Converted,2025-02-10,2025-02-20,600.0,January,1,14.0
+2025-01-27,Dev Malhotra,Amit Shah,HTAMSH1,Nikhil Malhotra,NM_Lead187,LinkedIn,Converted,2025-02-01,2025-02-11,800.0,January,1,5.0
+2025-01-27,Aman Verma,Priya Khanna,HTPRKH2,Muskan Desai,MD_Lead188,LinkedIn,Converted,2025-02-08,2025-02-18,1000.0,January,1,12.0
+2025-01-28,Priya Singh,Deepak Yadav,HTDEYA3,Krishna Joshi,KJ_Lead189,Referral,Converted,2025-02-06,2025-02-16,600.0,January,1,9.0
+2025-01-28,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vivaan Yadav,VY_Lead190,Referral,Converted,2025-02-10,2025-02-20,950.0,January,1,13.0
+2025-01-28,Riya Sharma,Karan Malhotra,HTKAMA1,Ananya Desai,AD_Lead191,Referral,Converted,2025-01-31,2025-02-10,700.0,January,1,3.0
+2025-01-28,Riya Sharma,Simran Kaur,HTSIKA2,Tanya Kulkarni,TK_Lead192,LinkedIn,In Progress,,,,January,1,
+2025-01-29,Arpit Khanna,Sneha Kapoor,HTSNKA2,Varun Singh,VS_Lead193,LinkedIn,Converted,2025-02-08,2025-02-18,700.0,January,1,10.0
+2025-01-29,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Malhotra,AM_Lead194,LinkedIn,Converted,2025-02-09,2025-02-19,550.0,January,1,11.0
+2025-01-29,Dev Malhotra,Neha Verma,HTNEVE2,Ayush Tiwari,AT_Lead195,Consultancy,Converted,2025-02-03,2025-02-13,550.0,January,1,5.0
+2025-01-29,Riya Sharma,Simran Kaur,HTSIKA2,Aditya Mehta,AM_Lead196,LinkedIn,Not Converted,,,,January,1,
+2025-01-29,Riya Sharma,Karan Malhotra,HTKAMA1,Nikhil Saxena,NS_Lead197,Walk-in,Converted,2025-02-13,2025-02-23,900.0,January,1,15.0
+2025-01-30,Dev Malhotra,Amit Shah,HTAMSH1,Saanvi Sharma,SS_Lead198,Referral,Converted,2025-02-08,2025-02-18,650.0,January,1,9.0
+2025-01-30,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Yadav,KY_Lead199,Referral,Converted,2025-02-07,2025-02-17,1000.0,January,1,8.0
+2025-01-30,Arpit Khanna,Pooja Nair,HTPONA4,Varun Arora,VA_Lead200,Naukri,In Progress,,,,January,1,
+2025-01-30,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ira Patel,IP_Lead201,Naukri,Converted,2025-02-04,2025-02-14,800.0,January,1,5.0
+2025-01-31,Dev Malhotra,Neha Verma,HTNEVE2,Vihaan Joshi,VJ_Lead202,Naukri,Converted,2025-02-06,2025-02-16,600.0,January,1,6.0
+2025-01-31,Arpit Khanna,Pooja Nair,HTPONA4,Mohit Jain,MJ_Lead203,Referral,Converted,2025-02-15,2025-02-25,650.0,January,1,15.0
+2025-01-31,Riya Sharma,Aditya Joshi,HTADJO3,Aisha Kapoor,AK_Lead204,Referral,Converted,2025-02-09,2025-02-19,650.0,January,1,9.0
+2025-01-31,Arpit Khanna,Pooja Nair,HTPONA4,Ritika Das,RD_Lead205,Referral,Converted,2025-02-13,2025-02-23,750.0,January,1,13.0
+2025-02-03,Arpit Khanna,Sneha Kapoor,HTSNKA2,Rohan Singh,RS_Lead206,Naukri,Converted,2025-02-15,2025-02-25,800.0,February,2,12.0
+2025-02-03,Arpit Khanna,Pooja Nair,HTPONA4,Rohan Das,RD_Lead207,Consultancy,Not Converted,,,,February,2,
+2025-02-03,Arpit Khanna,Sneha Kapoor,HTSNKA2,Yash Jain,YJ_Lead208,Referral,In Progress,,,,February,2,
+2025-02-03,Dev Malhotra,Neha Verma,HTNEVE2,Manish Desai,MD_Lead209,Referral,Converted,2025-02-12,2025-02-22,500.0,February,2,9.0
+2025-03-02,Arpit Khanna,Pooja Nair,HTPONA4,Shreya Joshi,SJ_Lead210,Consultancy,Converted,2025-02-07,2025-02-17,900.0,March,3,-23.0
+2025-02-04,Arpit Khanna,Sneha Kapoor,HTSNKA2,Siddharth Jain,SJ_Lead211,Consultancy,Converted,2025-02-10,2025-02-20,600.0,February,2,6.0
+2025-02-04,Dev Malhotra,Neha Verma,HTKAMA1,Navya Nair,NN_Lead212,Referral,Converted,2025-02-16,2025-02-26,750.0,February,2,12.0
+2025-02-04,Arpit Khanna,Rahul Mehta,HTRAME1,Yash Singh,YS_Lead213,Naukri,Not Converted,,,,February,2,
+2025-02-04,Arpit Khanna,Pooja Nair,HTPONA4,Rohan Reddy,RR_Lead214,Consultancy,Not Converted,,,,February,2,
+2025-02-05,Priya Singh,Arjun Reddy,HTARRE1,Tanya Tiwari,TT_Lead215,LinkedIn,Converted,2025-02-13,2025-02-23,850.0,February,2,8.0
+2025-05-02,Arpit Khanna,Rahul Mehta,HTRAME1,Riya Chatterjee,RC_Lead216,Consultancy,Converted,2025-02-12,2025-02-22,550.0,May,5,-79.0
+2025-02-05,Priya Singh,Anjali Desai,HTANDE4,Krishna Sharma,KS_Lead217,Consultancy,Converted,2025-02-16,2025-02-26,750.0,February,2,11.0
+2025-02-05,Riya Sharma,Megha Iyer,HTMEIY4,Nikhil Arora,NA_Lead218,Company Website,Converted,2025-02-11,2025-02-21,950.0,February,2,6.0
+2025-02-05,Dev Malhotra,Neha Verma,HTNEVE2,Ishaan Menon,IM_Lead219,Referral,Converted,2025-02-09,2025-02-19,1000.0,February,2,4.0
+2025-02-06,Priya Singh,Deepak Yadav,HTDEYA3,Mohit Joshi,MJ_Lead220,LinkedIn,Converted,2025-02-19,2025-03-01,900.0,February,2,13.0
+2025-02-06,Arpit Khanna,Pooja Nair,HTPONA4,Manish Gupta,MG_Lead221,Naukri,Converted,2025-02-19,2025-03-01,800.0,February,2,13.0
+2025-06-02,Dev Malhotra,Rohit Bansal,HTROBA3,Priyanka Sharma,PS_Lead222,Referral,Converted,2025-02-19,2025-03-01,600.0,June,6,-103.0
+2025-02-06,Riya Sharma,Karan Malhotra,HTKAMA1,Pooja Kapoor,PK_Lead223,Company Website,Converted,2025-02-18,2025-02-28,950.0,February,2,12.0
+2025-02-07,Priya Singh,Anjali Desai,HTANDE4,Tanya Yadav,TY_Lead224,Walk-in,In Progress,,,,February,2,
+2025-02-07,Arpit Khanna,Vikas Arora,HTVIAR3,Tanvi Joshi,TJ_Lead225,LinkedIn,Converted,2025-02-22,2025-03-04,550.0,February,2,15.0
+2025-02-07,Priya Singh,Anjali Desai,HTANDE4,Shreya Bose,SB_Lead226,LinkedIn,Not Converted,,,,February,2,
+2025-02-07,Priya Singh,Kavya Menon,HTKAME2,Myra Saxena,MS_Lead227,Referral,Converted,2025-02-18,2025-02-28,600.0,February,2,11.0
+2025-07-02,Riya Sharma,Megha Iyer,HTMEIY4,Ishaan Mehta,IM_Lead228,Referral,Converted,2025-02-16,2025-02-26,850.0,July,7,-136.0
+2025-02-10,Dev Malhotra,Amit Shah,HTAMSH1,Aarav Kapoor,AK_Lead229,Walk-in,Converted,2025-02-14,2025-02-24,600.0,February,2,4.0
+2025-02-10,Priya Singh,Anjali Desai,HTANDE4,Navya Pandey,NP_Lead230,Referral,Not Converted,,,,February,2,
+2025-02-10,Arpit Khanna,Vikas Arora,HTVIAR3,Meher Verma,MV_Lead231,Walk-in,Converted,2025-02-16,2025-02-26,800.0,February,2,6.0
+2025-02-10,Riya Sharma,Karan Malhotra,HTKAMA1,Navya Kulkarni,NK_Lead232,Naukri,Converted,2025-02-19,2025-03-01,750.0,February,2,9.0
+2025-02-11,Dev Malhotra,Neha Verma,HTNEVE2,Deepak Malhotra,DM_Lead233,Naukri,Converted,2025-02-20,2025-03-02,700.0,February,2,9.0
+2025-11-02,Riya Sharma,Simran Kaur,HTSIKA2,Krishna Iyer,KI_Lead234,Referral,Converted,2025-02-14,2025-02-24,650.0,November,11,-261.0
+2025-02-11,Dev Malhotra,Neha Verma,HTNEVE2,Ira Chatterjee,IC_Lead235,Company Website,Converted,2025-02-21,2025-03-03,650.0,February,2,10.0
+2025-02-11,Riya Sharma,Karan Malhotra,HTKAMA1,Myra Tiwari,MT_Lead236,Consultancy,Converted,2025-02-26,2025-03-08,750.0,February,2,15.0
+2025-02-11,Arpit Khanna,Vikas Arora,HTVIAR3,Riya Jain,RJ_Lead237,Walk-in,Not Converted,,,,February,2,
+2025-02-12,Priya Singh,Deepak Yadav,HTDEYA3,Kabir Verma,KV_Lead238,Company Website,Not Converted,,,,February,2,
+2025-02-12,Arpit Khanna,Pooja Nair,HTPONA4,Shreya Iyer,SI_Lead239,Naukri,Converted,2025-02-16,2025-02-26,900.0,February,2,4.0
+2025-12-02,Dev Malhotra,Neha Verma,HTNEVE2,Kritika Das,KD_Lead240,Company Website,Converted,2025-02-23,2025-03-05,550.0,December,12,-282.0
+2025-02-12,Arpit Khanna,Sneha Kapoor,HTSNKA2,Neha Pandey,NP_Lead241,Referral,Converted,2025-02-24,2025-03-06,500.0,February,2,12.0
+2025-02-13,Dev Malhotra,Rohit Bansal,HTROBA3,Vihaan Chatterjee,VC_Lead242,Naukri,Converted,2025-02-27,2025-03-09,950.0,February,2,14.0
+2025-02-13,Dev Malhotra,Neha Verma,HTNEVE2,Ritika Arora,RA_Lead243,Consultancy,In Progress,,,,February,2,
+2025-02-13,Priya Singh,Kavya Menon,HTKAME2,Priyanka Arora,PA_Lead244,LinkedIn,In Progress,,,,February,2,
+2025-02-13,Priya Singh,Kavya Menon,HTKAME2,Diya Nair,DN_Lead245,Walk-in,Converted,2025-02-25,2025-03-07,800.0,February,2,12.0
+2025-02-13,Dev Malhotra,Neha Verma,HTNEVE2,Varun Joshi,VJ_Lead246,Referral,Converted,2025-02-18,2025-02-28,750.0,February,2,5.0
+2025-02-14,Priya Singh,Arjun Reddy,HTARRE1,Aisha Saxena,AS_Lead247,Referral,Converted,2025-02-19,2025-03-01,550.0,February,2,5.0
+2025-02-14,Dev Malhotra,Amit Shah,HTAMSH1,Krishna Arora,KA_Lead248,Consultancy,Not Converted,,,,February,2,
+2025-02-14,Riya Sharma,Aditya Joshi,HTADJO3,Muskan Sharma,MS_Lead249,Company Website,In Progress,,,,February,2,
+2025-02-14,Riya Sharma,Karan Malhotra,HTKAMA1,Ayush Singh,AS_Lead250,LinkedIn,Converted,2025-02-18,2025-02-28,950.0,February,2,4.0
+2025-02-17,Dev Malhotra,Rohit Bansal,HTROBA3,Ananya Patel,AP_Lead251,LinkedIn,Converted,2025-02-26,2025-03-08,950.0,February,2,9.0
+2025-02-17,Arpit Khanna,Sneha Kapoor,HTSNKA2,Manish Arora,MA_Lead252,Consultancy,Not Converted,,,,February,2,
+2025-02-17,Arpit Khanna,Pooja Nair,HTPONA4,Priyanka Patel,PP_Lead253,Naukri,Converted,2025-02-28,2025-03-10,650.0,February,2,11.0
+2025-02-17,Priya Singh,Arjun Reddy,HTARRE1,Mohit Tiwari,MT_Lead254,Company Website,Converted,2025-02-25,2025-03-07,500.0,February,2,8.0
+2025-02-17,Dev Malhotra,Neha Verma,HTNEVE2,Navya Saxena,NS_Lead255,Consultancy,In Progress,,,,February,2,
+2025-02-18,Priya Singh,Deepak Yadav,HTDEYA3,Rohan Yadav,RY_Lead256,LinkedIn,In Progress,,,,February,2,
+2025-02-18,Dev Malhotra,Neha Verma,HTNEVE2,Rahul Menon,RM_Lead257,Referral,Converted,2025-02-24,2025-03-06,950.0,February,2,6.0
+2025-02-18,Arpit Khanna,Vikas Arora,HTVIAR3,Tanvi Malhotra,TM_Lead258,Naukri,Not Converted,,,,February,2,
+2025-02-18,Riya Sharma,Megha Iyer,HTMEIY4,Shreya Patel,SP_Lead259,Referral,Converted,2025-03-01,2025-03-11,900.0,February,2,11.0
+2025-02-19,Dev Malhotra,Neha Verma,HTNEVE2,Vivaan Joshi,VJ_Lead260,Consultancy,Converted,2025-02-22,2025-03-04,600.0,February,2,3.0
+2025-02-19,Aman Verma,Saurabh Gupta,HTSAGU1,Riya Reddy,RR_Lead261,Company Website,Converted,2025-02-22,2025-03-04,950.0,February,2,3.0
+2025-02-19,Priya Singh,Anjali Desai,HTANDE4,Manish Mehta,MM_Lead262,Walk-in,Converted,2025-02-23,2025-03-05,650.0,February,2,4.0
+2025-02-19,Arpit Khanna,Vikas Arora,HTVIAR3,Aditya Reddy,AR_Lead263,LinkedIn,Converted,2025-03-03,2025-03-13,950.0,February,2,12.0
+2025-02-20,Arpit Khanna,Pooja Nair,HTPONA4,Sai Iyer,SI_Lead264,Company Website,Converted,2025-03-03,2025-03-13,650.0,February,2,11.0
+2025-02-20,Arpit Khanna,Pooja Nair,HTPONA4,Arjun Iyer,AI_Lead265,Referral,Not Converted,,,,February,2,
+2025-02-20,Arpit Khanna,Sneha Kapoor,HTSNKA2,Aisha Tiwari,AT_Lead266,Consultancy,Converted,2025-02-26,2025-03-08,1000.0,February,2,6.0
+2025-02-20,Priya Singh,Arjun Reddy,HTARRE1,Kabir Khan,KK_Lead267,Walk-in,Not Converted,,,,February,2,
+2025-02-20,Aman Verma,Nitin Agarwal,HTNIAG3,Priyanka Saxena,PS_Lead268,Referral,Converted,2025-03-04,2025-03-14,600.0,February,2,12.0
+2025-02-21,Dev Malhotra,Rohit Bansal,HTROBA3,Riya Gupta,RG_Lead269,Company Website,Not Converted,,,,February,2,
+2025-02-21,Dev Malhotra,Neha Verma,HTNEVE2,Ayush Jain,AJ_Lead270,Referral,Converted,2025-03-07,2025-03-17,900.0,February,2,14.0
+2025-02-21,Arpit Khanna,Rahul Mehta,HTRAME1,Yash Bose,YB_Lead271,Company Website,Converted,2025-02-26,2025-03-08,700.0,February,2,5.0
+2025-02-21,Riya Sharma,Karan Malhotra,HTKAMA1,Meher Saxena,MS_Lead272,Consultancy,Converted,2025-03-05,2025-03-15,750.0,February,2,12.0
+2025-02-24,Priya Singh,Kavya Menon,HTKAME2,Deepak Menon,DM_Lead273,Consultancy,Converted,2025-03-03,2025-03-13,500.0,February,2,7.0
+2025-02-24,Arpit Khanna,Pooja Nair,HTPONA4,Varun Kulkarni,VK_Lead274,Referral,Converted,2025-03-07,2025-03-17,650.0,February,2,11.0
+2025-02-24,Arpit Khanna,Sneha Kapoor,HTSNKA2,Arjun Pandey,AP_Lead275,Consultancy,Not Converted,,,,February,2,
+2025-02-24,Riya Sharma,Karan Malhotra,HTKAMA1,Riya Kapoor,RK_Lead276,Consultancy,Converted,2025-03-08,2025-03-18,750.0,February,2,12.0
+2025-02-24,Aman Verma,Nitin Agarwal,HTNIAG3,Ananya Iyer,AI_Lead277,Naukri,Converted,2025-03-01,2025-03-11,700.0,February,2,5.0
+2025-02-25,Aman Verma,Saurabh Gupta,HTSAGU1,Rohan Jain,RJ_Lead278,Consultancy,Converted,2025-03-06,2025-03-16,1000.0,February,2,9.0
+2025-02-25,Riya Sharma,Karan Malhotra,HTKAMA1,Rahul Joshi,RJ_Lead279,Referral,Converted,2025-03-06,2025-03-16,600.0,February,2,9.0
+2025-02-25,Riya Sharma,Karan Malhotra,HTKAMA1,Kritika Singh,KS_Lead280,Naukri,Not Converted,,,,February,2,
+2025-02-25,Dev Malhotra,Neha Verma,HTNEVE2,Ira Kulkarni,IK_Lead281,Naukri,Converted,2025-03-06,2025-03-16,850.0,February,2,9.0
+2025-02-26,Arpit Khanna,Pooja Nair,HTPONA4,Sara Arora,SA_Lead282,Naukri,Not Converted,,,,February,2,
+2025-02-26,Riya Sharma,Karan Malhotra,HTKAMA1,Kabir Reddy,KR_Lead283,LinkedIn,Converted,2025-03-01,2025-03-11,700.0,February,2,3.0
+2025-02-26,Arpit Khanna,Pooja Nair,HTPONA4,Ishaan Arora,IA_Lead284,Consultancy,Converted,2025-03-02,2025-03-12,1000.0,February,2,4.0
+2025-02-26,Arpit Khanna,Rahul Mehta,HTRAME1,Diya Malhotra,DM_Lead285,Naukri,Converted,2025-03-09,2025-03-19,550.0,February,2,11.0
+2025-02-26,Priya Singh,Deepak Yadav,HTDEYA3,Tanvi Arora,TA_Lead286,Consultancy,Converted,2025-03-07,2025-03-17,600.0,February,2,9.0
+2025-02-27,Priya Singh,Arjun Reddy,HTARRE1,Ayush Bose,AB_Lead287,Referral,Converted,2025-03-02,2025-03-12,550.0,February,2,3.0
+2025-02-27,Arpit Khanna,Vikas Arora,HTVIAR3,Manish Patel,MP_Lead288,LinkedIn,Converted,2025-03-04,2025-03-14,700.0,February,2,5.0
+2025-02-27,Riya Sharma,Megha Iyer,HTMEIY4,Vivaan Kapoor,VK_Lead289,Walk-in,Converted,2025-03-13,2025-03-23,1000.0,February,2,14.0
+2025-02-27,Riya Sharma,Karan Malhotra,HTKAMA1,Kunal Jain,KJ_Lead290,Referral,Converted,2025-03-08,2025-03-18,550.0,February,2,9.0
+2025-02-28,Arpit Khanna,Pooja Nair,HTPONA4,Pooja Saxena,PS_Lead291,Consultancy,Converted,2025-03-10,2025-03-20,950.0,February,2,10.0
+2025-02-28,Dev Malhotra,Rohit Bansal,HTROBA3,Deepak Gupta,DG_Lead292,Company Website,Converted,2025-03-07,2025-03-17,900.0,February,2,7.0
+2025-02-28,Arpit Khanna,Pooja Nair,HTPONA4,Kritika Nair,KN_Lead293,Company Website,Converted,2025-03-04,2025-03-14,550.0,February,2,4.0
+2025-02-28,Aman Verma,Nitin Agarwal,HTNIAG3,Aditya Desai,AD_Lead294,Walk-in,Not Converted,,,,February,2,
+2025-02-28,Priya Singh,Arjun Reddy,HTARRE1,Pooja Sharma,PS_Lead295,Consultancy,Converted,2025-03-12,2025-03-22,800.0,February,2,12.0
+2025-03-03,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vivaan Tiwari,VT_Lead296,Walk-in,Not Converted,,,,March,3,
+2025-03-03,Riya Sharma,Aditya Joshi,HTADJO3,Meher Iyer,MI_Lead297,LinkedIn,In Progress,,,,March,3,
+2025-03-03,Arpit Khanna,Pooja Nair,HTPONA4,Kritika Kulkarni,KK_Lead298,Referral,Converted,2025-03-13,2025-03-23,500.0,March,3,10.0
+2025-03-03,Priya Singh,Anjali Desai,HTANDE4,Vihaan Sharma,VS_Lead299,Naukri,In Progress,,,,March,3,
+2025-04-03,Riya Sharma,Simran Kaur,HTSIKA2,Mohit Arora,MA_Lead300,Company Website,In Progress,,,,April,4,
+2025-03-04,Aman Verma,Nitin Agarwal,HTNIAG3,Ananya Reddy,AR_Lead301,Referral,Converted,2025-03-10,2025-03-20,600.0,March,3,6.0
+2025-03-04,Priya Singh,Anjali Desai,HTANDE4,Aarav Nair,AN_Lead302,LinkedIn,Converted,2025-03-12,2025-03-22,650.0,March,3,8.0
+2025-03-04,Arpit Khanna,Pooja Nair,HTPONA4,Siddharth Reddy,SR_Lead303,LinkedIn,Converted,2025-03-07,2025-03-17,550.0,March,3,3.0
+2025-03-04,Priya Singh,Deepak Yadav,HTDEYA3,Riya Singh,RS_Lead304,Referral,Converted,2025-03-19,2025-03-29,500.0,March,3,15.0
+2025-03-05,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ishaan Bose,IB_Lead305,Company Website,In Progress,,,,March,3,
+2025-05-03,Arpit Khanna,Vikas Arora,HTVIAR3,Neha Kapoor,NK_Lead306,Consultancy,Converted,2025-03-12,2025-03-22,650.0,May,5,-52.0
+2025-03-05,Dev Malhotra,Neha Verma,HTNEVE2,Meher Arora,MA_Lead307,Walk-in,Converted,2025-03-10,2025-03-20,900.0,March,3,5.0
+2025-03-05,Riya Sharma,Megha Iyer,HTMEIY4,Rahul Singh,RS_Lead308,Referral,Converted,2025-03-20,2025-03-30,800.0,March,3,15.0
+2025-03-06,Aman Verma,Saurabh Gupta,HTSAGU1,Ishaan Malhotra,IM_Lead309,Company Website,Not Converted,,,,March,3,
+2025-03-06,Priya Singh,Anjali Desai,HTANDE4,Vivaan Desai,VD_Lead310,Walk-in,Converted,2025-03-17,2025-03-27,950.0,March,3,11.0
+2025-03-06,Riya Sharma,Karan Malhotra,HTKAMA1,Aarav Chatterjee,AC_Lead311,Consultancy,Converted,2025-03-20,2025-03-30,950.0,March,3,14.0
+2025-06-03,Arpit Khanna,Sneha Kapoor,HTSNKA2,Pooja Arora,PA_Lead312,Consultancy,Converted,2025-03-12,2025-03-22,950.0,June,6,-83.0
+2025-03-06,Priya Singh,Anjali Desai,HTANDE4,Ritika Singh,RS_Lead313,Walk-in,Converted,2025-03-20,2025-03-30,500.0,March,3,14.0
+2025-03-07,Riya Sharma,Karan Malhotra,HTKAMA1,Pooja Das,PD_Lead314,Walk-in,Converted,2025-03-18,2025-03-28,500.0,March,3,11.0
+2025-03-07,Dev Malhotra,Neha Verma,HTNEVE2,Kabir Patel,KP_Lead315,Naukri,Converted,2025-03-16,2025-03-26,650.0,March,3,9.0
+2025-03-07,Riya Sharma,Karan Malhotra,HTKAMA1,Sara Patel,SP_Lead316,Company Website,In Progress,,,,March,3,
+2025-03-07,Riya Sharma,Karan Malhotra,HTKAMA1,Varun Pandey,VP_Lead317,Walk-in,Converted,2025-03-21,2025-03-31,850.0,March,3,14.0
+2025-10-03,Priya Singh,Deepak Yadav,HTDEYA3,Sai Nair,SN_Lead318,Walk-in,Converted,2025-03-20,2025-03-30,550.0,October,10,-197.0
+2025-03-10,Arpit Khanna,Pooja Nair,HTPONA4,Krishna Chatterjee,KC_Lead319,Referral,Converted,2025-03-23,2025-04-02,600.0,March,3,13.0
+2025-03-10,Arpit Khanna,Pooja Nair,HTPONA4,Sai Arora,SA_Lead320,LinkedIn,Converted,2025-03-24,2025-04-03,950.0,March,3,14.0
+2025-03-10,Dev Malhotra,Neha Verma,HTNEVE2,Navya Desai,ND_Lead321,Referral,Converted,2025-03-20,2025-03-30,850.0,March,3,10.0
+2025-03-10,Dev Malhotra,Amit Shah,HTAMSH1,Tanya Singh,TS_Lead322,Consultancy,In Progress,,,,March,3,
+2025-03-11,Arpit Khanna,Rahul Mehta,HTRAME1,Sara Sharma,SS_Lead323,Consultancy,Converted,2025-03-15,2025-03-25,750.0,March,3,4.0
+2025-11-03,Dev Malhotra,Amit Shah,HTAMSH1,Aisha Nair,AN_Lead324,Consultancy,In Progress,,,,November,11,
+2025-03-11,Arpit Khanna,Sneha Kapoor,HTSNKA2,Tanvi Yadav,TY_Lead325,LinkedIn,Converted,2025-03-25,2025-04-04,950.0,March,3,14.0
+2025-03-11,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Nair,KN_Lead326,Walk-in,Converted,2025-03-21,2025-03-31,600.0,March,3,10.0
+2025-03-12,Riya Sharma,Karan Malhotra,HTKAMA1,Aditya Iyer,AI_Lead327,Company Website,Converted,2025-03-26,2025-04-05,900.0,March,3,14.0
+2025-03-12,Aman Verma,Saurabh Gupta,HTSAGU1,Nikhil Iyer,NI_Lead328,Naukri,Not Converted,,,,March,3,
+2025-03-12,Dev Malhotra,Neha Verma,HTNEVE2,Varun Verma,VV_Lead329,Consultancy,Converted,2025-03-25,2025-04-04,750.0,March,3,13.0
+2025-12-03,Dev Malhotra,Neha Verma,HTNEVE2,Aditya Das,AD_Lead330,Referral,Converted,2025-03-17,2025-03-27,600.0,December,12,-261.0
+2025-03-13,Priya Singh,Anjali Desai,HTANDE4,Ayush Khan,AK_Lead331,Company Website,Converted,2025-03-28,2025-04-07,650.0,March,3,15.0
+2025-03-13,Arpit Khanna,Pooja Nair,HTPONA4,Meher Kapoor,MK_Lead332,Consultancy,Converted,2025-03-26,2025-04-05,950.0,March,3,13.0
+2025-03-13,Arpit Khanna,Pooja Nair,HTPONA4,Arjun Jain,AJ_Lead333,Naukri,Converted,2025-03-17,2025-03-27,950.0,March,3,4.0
+2025-03-13,Arpit Khanna,Pooja Nair,HTPONA4,Nikhil Pandey,NP_Lead334,Company Website,Not Converted,,,,March,3,
+2025-03-13,Arpit Khanna,Sneha Kapoor,HTSNKA2,Sara Joshi,SJ_Lead335,Naukri,Converted,2025-03-17,2025-03-27,650.0,March,3,4.0
+2025-03-14,Priya Singh,Anjali Desai,HTANDE4,Muskan Menon,MM_Lead336,Referral,Converted,2025-03-24,2025-04-03,700.0,March,3,10.0
+2025-03-14,Arpit Khanna,Vikas Arora,HTVIAR3,Krishna Gupta,KG_Lead337,Walk-in,Converted,2025-03-29,2025-04-08,550.0,March,3,15.0
+2025-03-14,Riya Sharma,Aditya Joshi,HTADJO3,Sara Bose,SB_Lead338,LinkedIn,Converted,2025-03-29,2025-04-08,650.0,March,3,15.0
+2025-03-14,Riya Sharma,Karan Malhotra,HTKAMA1,Pooja Verma,PV_Lead339,Referral,Converted,2025-03-20,2025-03-30,850.0,March,3,6.0
+2025-03-17,Dev Malhotra,Amit Shah,HTAMSH1,Yash Malhotra,YM_Lead340,Company Website,Not Converted,,,,March,3,
+2025-03-17,Arpit Khanna,Pooja Nair,HTPONA4,Sara Singh,SS_Lead341,Consultancy,Converted,2025-03-21,2025-03-31,1000.0,March,3,4.0
+2025-03-17,Dev Malhotra,Neha Verma,HTNEVE2,Harsh Khan,HK_Lead342,Consultancy,In Progress,,,,March,3,
+2025-03-17,Aman Verma,Nitin Agarwal,HTNIAG3,Ananya Arora,AA_Lead343,Naukri,Converted,2025-03-22,2025-04-01,800.0,March,3,5.0
+2025-03-17,Riya Sharma,Aditya Joshi,HTADJO3,Nikhil Reddy,NR_Lead344,LinkedIn,Converted,2025-03-28,2025-04-07,950.0,March,3,11.0
+2025-03-18,Priya Singh,Anjali Desai,HTANDE4,Siddharth Yadav,SY_Lead345,LinkedIn,In Progress,,,,March,3,
+2025-03-18,Riya Sharma,Megha Iyer,HTMEIY4,Deepak Kulkarni,DK_Lead346,LinkedIn,Converted,2025-03-22,2025-04-01,650.0,March,3,4.0
+2025-03-18,Arpit Khanna,Sneha Kapoor,HTSNKA2,Navya Menon,NM_Lead347,LinkedIn,Converted,2025-04-01,2025-04-11,600.0,March,3,14.0
+2025-03-18,Aman Verma,Saurabh Gupta,HTSAGU1,Ayush Patel,AP_Lead348,Walk-in,Converted,2025-03-30,2025-04-09,700.0,March,3,12.0
+2025-03-19,Riya Sharma,Karan Malhotra,HTKAMA1,Tanya Chatterjee,TC_Lead349,Naukri,Converted,2025-03-25,2025-04-04,650.0,March,3,6.0
+2025-03-19,Aman Verma,Saurabh Gupta,HTSAGU1,Yash Menon,YM_Lead350,Walk-in,Not Converted,,,,March,3,
+2025-03-19,Arpit Khanna,Vikas Arora,HTVIAR3,Krishna Yadav,KY_Lead351,Naukri,Not Converted,,,,March,3,
+2025-03-19,Priya Singh,Deepak Yadav,HTDEYA3,Myra Verma,MV_Lead352,Walk-in,Converted,2025-03-28,2025-04-07,900.0,March,3,9.0
+2025-03-19,Dev Malhotra,Neha Verma,HTNEVE2,Kritika Malhotra,KM_Lead353,Company Website,Converted,2025-03-31,2025-04-10,800.0,March,3,12.0
+2025-03-20,Riya Sharma,Karan Malhotra,HTKAMA1,Neha Jain,NJ_Lead354,Walk-in,Converted,2025-03-27,2025-04-06,650.0,March,3,7.0
+2025-03-20,Aman Verma,Saurabh Gupta,HTSAGU1,Tanya Desai,TD_Lead355,Company Website,Not Converted,,,,March,3,
+2025-03-20,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Chatterjee,KC_Lead356,Walk-in,Converted,2025-03-29,2025-04-08,950.0,March,3,9.0
+2025-03-20,Priya Singh,Arjun Reddy,HTARRE1,Ayush Joshi,AJ_Lead357,Walk-in,Not Converted,,,,March,3,
+2025-03-21,Riya Sharma,Karan Malhotra,HTKAMA1,Sai Sharma,SS_Lead358,LinkedIn,Not Converted,,,,March,3,
+2025-03-21,Riya Sharma,Megha Iyer,HTMEIY4,Rohan Desai,RD_Lead359,Walk-in,Converted,2025-04-04,2025-04-14,900.0,March,3,14.0
+2025-03-21,Arpit Khanna,Sneha Kapoor,HTSNKA2,Siddharth Joshi,SJ_Lead360,Consultancy,Not Converted,,,,March,3,
+2025-03-21,Arpit Khanna,Vikas Arora,HTVIAR3,Aarav Desai,AD_Lead361,Naukri,In Progress,,,,March,3,
+2025-03-21,Priya Singh,Anjali Desai,HTANDE4,Ishaan Desai,ID_Lead362,Company Website,Not Converted,,,,March,3,
+2025-03-24,Priya Singh,Anjali Desai,HTANDE4,Kritika Gupta,KG_Lead363,Consultancy,Converted,2025-04-07,2025-04-17,650.0,March,3,14.0
+2025-03-24,Dev Malhotra,Rohit Bansal,HTROBA3,Kritika Yadav,KY_Lead364,Walk-in,Converted,2025-04-05,2025-04-15,1000.0,March,3,12.0
+2025-03-24,Priya Singh,Arjun Reddy,HTARRE1,Ritika Yadav,RY_Lead365,Walk-in,Converted,2025-04-01,2025-04-11,950.0,March,3,8.0
+2025-03-24,Arpit Khanna,Pooja Nair,HTPONA4,Siddharth Desai,SD_Lead366,Walk-in,Converted,2025-03-29,2025-04-08,700.0,March,3,5.0
+2025-03-25,Dev Malhotra,Rohit Bansal,HTROBA3,Tanvi Jain,TJ_Lead367,Walk-in,Converted,2025-04-05,2025-04-15,700.0,March,3,11.0
+2025-03-25,Riya Sharma,Simran Kaur,HTSIKA2,Riya Patel,RP_Lead368,LinkedIn,Converted,2025-04-07,2025-04-17,550.0,March,3,13.0
+2025-03-25,Dev Malhotra,Neha Verma,HTNEVE2,Kabir Jain,KJ_Lead369,LinkedIn,Not Converted,,,,March,3,
+2025-03-25,Riya Sharma,Karan Malhotra,HTKAMA1,Sai Saxena,SS_Lead370,Walk-in,Converted,2025-04-08,2025-04-18,700.0,March,3,14.0
+2025-03-25,Dev Malhotra,Amit Shah,HTAMSH1,Aditya Saxena,AS_Lead371,Walk-in,Converted,2025-04-04,2025-04-14,550.0,March,3,10.0
+2025-03-26,Dev Malhotra,Neha Verma,HTNEVE2,Deepak Jain,DJ_Lead372,Consultancy,Converted,2025-03-31,2025-04-10,550.0,March,3,5.0
+2025-03-26,Aman Verma,Priya Khanna,HTPRKH2,Deepak Kapoor,DK_Lead373,Walk-in,Converted,2025-04-07,2025-04-17,800.0,March,3,12.0
+2025-03-26,Aman Verma,Nitin Agarwal,HTNIAG3,Harsh Das,HD_Lead374,Walk-in,Converted,2025-04-05,2025-04-15,900.0,March,3,10.0
+2025-03-26,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Yadav,NY_Lead375,Company Website,Not Converted,,,,March,3,
+2025-03-27,Priya Singh,Arjun Reddy,HTARRE1,Rahul Sharma,RS_Lead376,LinkedIn,Not Converted,,,,March,3,
+2025-03-27,Priya Singh,Anjali Desai,HTANDE4,Aditya Arora,AA_Lead377,Referral,Converted,2025-04-01,2025-04-11,850.0,March,3,5.0
+2025-03-27,Riya Sharma,Megha Iyer,HTMEIY4,Ritika Verma,RV_Lead378,LinkedIn,Converted,2025-04-08,2025-04-18,550.0,March,3,12.0
+2025-03-27,Dev Malhotra,Neha Verma,HTNEVE2,Priyanka Kulkarni,PK_Lead379,Referral,Converted,2025-04-02,2025-04-12,700.0,March,3,6.0
+2025-03-27,Arpit Khanna,Rahul Mehta,HTRAME1,Muskan Gupta,MG_Lead380,LinkedIn,Converted,2025-04-03,2025-04-13,900.0,March,3,7.0
+2025-03-28,Arpit Khanna,Pooja Nair,HTPONA4,Mohit Singh,MS_Lead381,Company Website,Converted,2025-04-03,2025-04-13,800.0,March,3,6.0
+2025-03-28,Riya Sharma,Simran Kaur,HTSIKA2,Ayush Chatterjee,AC_Lead382,Walk-in,Not Converted,,,,March,3,
+2025-03-28,Dev Malhotra,Neha Verma,HTANDE4,Saanvi Chatterjee,SC_Lead383,Referral,Converted,2025-03-31,2025-04-10,850.0,March,3,3.0
+2025-03-28,Aman Verma,Priya Khanna,HTPRKH2,Neha Khan,NK_Lead384,Walk-in,Converted,2025-04-09,2025-04-19,1000.0,March,3,12.0
+2025-03-31,Riya Sharma,Karan Malhotra,HTKAMA1,Siddharth Kapoor,SK_Lead385,Company Website,Converted,2025-04-09,2025-04-19,950.0,March,3,9.0
+2025-03-31,Dev Malhotra,Amit Shah,HTAMSH1,Aarav Gupta,AG_Lead386,Company Website,Converted,2025-04-08,2025-04-18,750.0,March,3,8.0
+2025-03-31,Arpit Khanna,Rahul Mehta,HTRAME1,Diya Singh,DS_Lead387,Company Website,Converted,2025-04-06,2025-04-16,750.0,March,3,6.0
+2025-03-31,Riya Sharma,Simran Kaur,HTSIKA2,Ira Kapoor,IK_Lead388,Naukri,Converted,2025-04-13,2025-04-23,850.0,March,3,13.0
+2025-03-31,Riya Sharma,Aditya Joshi,HTADJO3,Ritika Khan,RK_Lead389,LinkedIn,Converted,2025-04-14,2025-04-24,950.0,March,3,14.0
+2025-01-04,Priya Singh,Kavya Menon,HTKAME2,Vihaan Nair,VN_Lead390,Referral,In Progress,,,,January,1,
+2025-04-01,Dev Malhotra,Amit Shah,HTAMSH1,Mohit Khan,MK_Lead391,Naukri,Converted,2025-04-12,2025-04-22,1000.0,April,4,11.0
+2025-04-01,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ananya Verma,AV_Lead392,Referral,Not Converted,,,,April,4,
+2025-04-01,Priya Singh,Deepak Yadav,HTDEYA3,Kritika Jain,KJ_Lead393,Consultancy,Converted,2025-04-06,2025-04-16,700.0,April,4,5.0
+2025-04-02,Aman Verma,Saurabh Gupta,HTSAGU1,Krishna Singh,KS_Lead394,LinkedIn,Converted,2025-04-11,2025-04-21,800.0,April,4,9.0
+2025-04-02,Arpit Khanna,Rahul Mehta,HTRAME1,Krishna Kulkarni,KK_Lead395,Naukri,Converted,2025-04-12,2025-04-22,650.0,April,4,10.0
+2025-02-04,Arpit Khanna,Pooja Nair,HTPONA4,Ananya Nair,AN_Lead396,Walk-in,Converted,2025-04-16,2025-04-26,1000.0,February,2,71.0
+2025-04-02,Arpit Khanna,Vikas Arora,HTVIAR3,Kabir Chatterjee,KC_Lead397,Consultancy,Converted,2025-04-15,2025-04-25,550.0,April,4,13.0
+2025-04-03,Priya Singh,Arjun Reddy,HTARRE1,Shreya Arora,SA_Lead398,Consultancy,Converted,2025-04-18,2025-04-28,900.0,April,4,15.0
+2025-04-03,Riya Sharma,Simran Kaur,HTSIKA2,Kabir Joshi,KJ_Lead399,Company Website,In Progress,,,,April,4,
+2025-04-03,Priya Singh,Anjali Desai,HTANDE4,Ritika Gupta,RG_Lead400,Referral,Converted,2025-04-12,2025-04-22,500.0,April,4,9.0
+2025-04-03,Riya Sharma,Karan Malhotra,HTKAMA1,Neha Chatterjee,NC_Lead401,Company Website,Converted,2025-04-16,2025-04-26,850.0,April,4,13.0
+2025-03-04,Dev Malhotra,Neha Verma,HTKAMA1,Kabir Desai,KD_Lead402,LinkedIn,Converted,2025-04-11,2025-04-21,850.0,March,3,38.0
+2025-04-04,Aman Verma,Priya Khanna,HTPRKH2,Ayush Menon,AM_Lead403,Company Website,Converted,2025-04-09,2025-04-19,750.0,April,4,5.0
+2025-04-04,Arpit Khanna,Pooja Nair,HTPONA4,Vivaan Pandey,VP_Lead404,Company Website,Not Converted,,,,April,4,
+2025-04-04,Dev Malhotra,Amit Shah,HTAMSH1,Aisha Das,AD_Lead405,Walk-in,Not Converted,,,,April,4,
+2025-04-04,Arpit Khanna,Pooja Nair,HTPONA4,Deepak Khan,DK_Lead406,Referral,Not Converted,,,,April,4,
+2025-04-07,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Malhotra,KM_Lead407,Referral,Converted,2025-04-20,2025-04-30,1000.0,April,4,13.0
+2025-07-04,Priya Singh,Anjali Desai,HTANDE4,Vivaan Singh,VS_Lead408,Consultancy,Converted,2025-04-15,2025-04-25,750.0,July,7,-80.0
+2025-04-07,Priya Singh,Arjun Reddy,HTARRE1,Yash Saxena,YS_Lead409,Naukri,Converted,2025-04-21,2025-05-01,800.0,April,4,14.0
+2025-04-07,Priya Singh,Deepak Yadav,HTDEYA3,Diya Das,DD_Lead410,Consultancy,Converted,2025-04-17,2025-04-27,1000.0,April,4,10.0
+2025-04-07,Arpit Khanna,Rahul Mehta,HTRAME1,Meher Patel,MP_Lead411,Company Website,Converted,2025-04-12,2025-04-22,950.0,April,4,5.0
+2025-04-08,Riya Sharma,Karan Malhotra,HTKAMA1,Aarav Joshi,AJ_Lead412,LinkedIn,Converted,2025-04-22,2025-05-02,750.0,April,4,14.0
+2025-04-08,Dev Malhotra,Neha Verma,HTNEVE2,Rahul Malhotra,RM_Lead413,LinkedIn,Converted,2025-04-18,2025-04-28,1000.0,April,4,10.0
+2025-08-04,Dev Malhotra,Neha Verma,HTNEVE2,Aditya Sharma,AS_Lead414,Company Website,Converted,2025-04-21,2025-05-01,1000.0,August,8,-105.0
+2025-04-08,Dev Malhotra,Neha Verma,HTNEVE2,Kunal Kulkarni,KK_Lead415,Referral,Not Converted,,,,April,4,
+2025-04-09,Dev Malhotra,Amit Shah,HTAMSH1,Shreya Gupta,SG_Lead416,Consultancy,Not Converted,,,,April,4,
+2025-04-09,Arpit Khanna,Rahul Mehta,HTRAME1,Deepak Chatterjee,DC_Lead417,Naukri,Converted,2025-04-18,2025-04-28,700.0,April,4,9.0
+2025-04-09,Arpit Khanna,Sneha Kapoor,HTSNKA2,Myra Kulkarni,MK_Lead418,Walk-in,Converted,2025-04-24,2025-05-04,650.0,April,4,15.0
+2025-04-09,Arpit Khanna,Rahul Mehta,HTRAME1,Mohit Kulkarni,MK_Lead419,Naukri,Not Converted,,,,April,4,
+2025-09-04,Dev Malhotra,Neha Verma,HTNEVE2,Saanvi Das,SD_Lead420,LinkedIn,Converted,2025-04-19,2025-04-29,500.0,September,9,-138.0
+2025-04-10,Aman Verma,Saurabh Gupta,HTSAGU1,Myra Pandey,MP_Lead421,Naukri,Not Converted,,,,April,4,
+2025-04-10,Dev Malhotra,Neha Verma,HTNEVE2,Riya Iyer,RI_Lead422,Walk-in,Not Converted,,,,April,4,
+2025-04-10,Riya Sharma,Karan Malhotra,HTKAMA1,Shreya Desai,SD_Lead423,Naukri,Converted,2025-04-16,2025-04-26,900.0,April,4,6.0
+2025-04-10,Aman Verma,Priya Khanna,HTPRKH2,Manish Menon,MM_Lead424,Referral,Converted,2025-04-23,2025-05-03,700.0,April,4,13.0
+2025-04-11,Aman Verma,Priya Khanna,HTPRKH2,Vivaan Arora,VA_Lead425,Consultancy,Converted,2025-04-26,2025-05-06,550.0,April,4,15.0
+2025-11-04,Arpit Khanna,Pooja Nair,HTPONA4,Deepak Reddy,DR_Lead426,Company Website,Converted,2025-04-14,2025-04-24,550.0,November,11,-204.0
+2025-04-11,Priya Singh,Arjun Reddy,HTARRE1,Muskan Yadav,MY_Lead427,Company Website,Converted,2025-04-20,2025-04-30,900.0,April,4,9.0
+2025-04-11,Arpit Khanna,Rahul Mehta,HTRAME1,Vihaan Iyer,VI_Lead428,Company Website,Not Converted,,,,April,4,
+2025-04-11,Riya Sharma,Karan Malhotra,HTKAMA1,Neha Kulkarni,NK_Lead429,Walk-in,Converted,2025-04-22,2025-05-02,700.0,April,4,11.0
+2025-04-14,Dev Malhotra,Neha Verma,HTNEVE2,Rohan Malhotra,RM_Lead430,Walk-in,Converted,2025-04-23,2025-05-03,750.0,April,4,9.0
+2025-04-14,Aman Verma,Nitin Agarwal,HTNIAG3,Vihaan Das,VD_Lead431,Referral,Converted,2025-04-24,2025-05-04,800.0,April,4,10.0
+2025-04-14,Riya Sharma,Karan Malhotra,HTKAMA1,Ayush Pandey,AP_Lead432,Company Website,Converted,2025-04-28,2025-05-08,700.0,April,4,14.0
+2025-04-14,Dev Malhotra,Amit Shah,HTAMSH1,Priyanka Iyer,PI_Lead433,Walk-in,Converted,2025-04-20,2025-04-30,550.0,April,4,6.0
+2025-04-15,Dev Malhotra,Amit Shah,HTAMSH1,Kritika Saxena,KS_Lead434,Referral,Converted,2025-04-23,2025-05-03,750.0,April,4,8.0
+2025-04-15,Priya Singh,Arjun Reddy,HTARRE1,Aditya Pandey,AP_Lead435,Naukri,In Progress,,,,April,4,
+2025-04-15,Riya Sharma,Karan Malhotra,HTKAMA1,Myra Menon,MM_Lead436,Company Website,Converted,2025-04-25,2025-05-05,750.0,April,4,10.0
+2025-04-15,Arpit Khanna,Vikas Arora,HTVIAR3,Aarav Iyer,AI_Lead437,Naukri,Not Converted,,,,April,4,
+2025-04-15,Arpit Khanna,Pooja Nair,HTPONA4,Tanya Sharma,TS_Lead438,Naukri,Converted,2025-04-23,2025-05-03,750.0,April,4,8.0
+2025-04-16,Riya Sharma,Megha Iyer,HTMEIY4,Rohan Kulkarni,RK_Lead439,Walk-in,Converted,2025-04-29,2025-05-09,900.0,April,4,13.0
+2025-04-16,Riya Sharma,Karan Malhotra,HTKAMA1,Myra Gupta,MG_Lead440,Company Website,Converted,2025-04-20,2025-04-30,700.0,April,4,4.0
+2025-04-16,Riya Sharma,Simran Kaur,HTSIKA2,Kabir Menon,KM_Lead441,Consultancy,Converted,2025-04-22,2025-05-02,700.0,April,4,6.0
+2025-04-16,Dev Malhotra,Neha Verma,HTNEVE2,Aditya Joshi,AJ_Lead442,Walk-in,Not Converted,,,,April,4,
+2025-04-17,Arpit Khanna,Sneha Kapoor,HTSNKA2,Varun Das,VD_Lead443,Consultancy,Converted,2025-04-24,2025-05-04,550.0,April,4,7.0
+2025-04-17,Dev Malhotra,Amit Shah,HTAMSH1,Sai Singh,SS_Lead444,Consultancy,Converted,2025-05-01,2025-05-11,500.0,April,4,14.0
+2025-04-17,Arpit Khanna,Sneha Kapoor,HTSNKA2,Kunal Singh,KS_Lead445,Referral,Not Converted,,,,April,4,
+2025-04-17,Riya Sharma,Karan Malhotra,HTKAMA1,Yash Joshi,YJ_Lead446,Naukri,Converted,2025-04-28,2025-05-08,900.0,April,4,11.0
+2025-04-17,Riya Sharma,Karan Malhotra,HTKAMA1,Yash Verma,YV_Lead447,Consultancy,In Progress,,,,April,4,
+2025-04-18,Arpit Khanna,Pooja Nair,HTPONA4,Shreya Saxena,SS_Lead448,Walk-in,Converted,2025-04-25,2025-05-05,850.0,April,4,7.0
+2025-04-18,Priya Singh,Anjali Desai,HTANDE4,Ira Jain,IJ_Lead449,Company Website,Converted,2025-05-02,2025-05-12,600.0,April,4,14.0
+2025-04-18,Arpit Khanna,Pooja Nair,HTPONA4,Siddharth Singh,SS_Lead450,Walk-in,Not Converted,,,,April,4,
+2025-04-18,Dev Malhotra,Neha Verma,HTNEVE2,Rahul Patel,RP_Lead451,Consultancy,Converted,2025-04-23,2025-05-03,550.0,April,4,5.0
+2025-04-21,Dev Malhotra,Neha Verma,HTNEVE2,Ishaan Reddy,IR_Lead452,Walk-in,Converted,2025-05-05,2025-05-15,850.0,April,4,14.0
+2025-04-21,Riya Sharma,Simran Kaur,HTSIKA2,Neha Desai,ND_Lead453,Consultancy,Converted,2025-05-03,2025-05-13,500.0,April,4,12.0
+2025-04-21,Dev Malhotra,Neha Verma,HTNEVE2,Deepak Patel,DP_Lead454,Referral,Converted,2025-05-03,2025-05-13,750.0,April,4,12.0
+2025-04-21,Arpit Khanna,Vikas Arora,HTVIAR3,Rahul Yadav,RY_Lead455,Consultancy,Converted,2025-05-01,2025-05-11,850.0,April,4,10.0
+2025-04-21,Arpit Khanna,Sneha Kapoor,HTSNKA2,Aisha Arora,AA_Lead456,Company Website,Converted,2025-04-27,2025-05-07,850.0,April,4,6.0
+2025-04-22,Arpit Khanna,Vikas Arora,HTVIAR3,Sara Kapoor,SK_Lead457,Naukri,Converted,2025-04-27,2025-05-07,850.0,April,4,5.0
+2025-04-22,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ritika Kapoor,RK_Lead458,Naukri,Converted,2025-05-02,2025-05-12,750.0,April,4,10.0
+2025-04-22,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Patel,KP_Lead459,Referral,Converted,2025-05-02,2025-05-12,850.0,April,4,10.0
+2025-04-22,Arpit Khanna,Pooja Nair,HTPONA4,Kritika Chatterjee,KC_Lead460,Referral,Not Converted,,,,April,4,
+2025-04-23,Dev Malhotra,Amit Shah,HTAMSH1,Riya Kulkarni,RK_Lead461,LinkedIn,Converted,2025-05-06,2025-05-16,850.0,April,4,13.0
+2025-04-23,Dev Malhotra,Neha Verma,HTNEVE2,Meher Joshi,MJ_Lead462,Walk-in,Converted,2025-05-03,2025-05-13,1000.0,April,4,10.0
+2025-04-23,Arpit Khanna,Rahul Mehta,HTRAME1,Priyanka Gupta,PG_Lead463,Walk-in,Converted,2025-05-02,2025-05-12,650.0,April,4,9.0
+2025-04-23,Priya Singh,Arjun Reddy,HTARRE1,Shreya Kulkarni,SK_Lead464,Referral,Converted,2025-05-02,2025-05-12,800.0,April,4,9.0
+2025-04-24,Dev Malhotra,Neha Verma,HTNEVE2,Manish Nair,MN_Lead465,LinkedIn,Converted,2025-04-29,2025-05-09,1000.0,April,4,5.0
+2025-04-24,Arpit Khanna,Rahul Mehta,HTRAME1,Manish Chatterjee,MC_Lead466,Naukri,Converted,2025-05-09,2025-05-19,550.0,April,4,15.0
+2025-04-24,Priya Singh,Deepak Yadav,HTDEYA3,Yash Patel,YP_Lead467,Company Website,Not Converted,,,,April,4,
+2025-04-24,Dev Malhotra,Neha Verma,HTNEVE2,Saanvi Patel,SP_Lead468,Naukri,Converted,2025-04-27,2025-05-07,500.0,April,4,3.0
+2025-04-24,Dev Malhotra,Neha Verma,HTNEVE2,Mohit Verma,MV_Lead469,Consultancy,Converted,2025-05-01,2025-05-11,650.0,April,4,7.0
+2025-04-25,Riya Sharma,Karan Malhotra,HTKAMA1,Krishna Menon,KM_Lead470,Naukri,Converted,2025-04-29,2025-05-09,500.0,April,4,4.0
+2025-04-25,Priya Singh,Arjun Reddy,HTARRE1,Harsh Joshi,HJ_Lead471,LinkedIn,In Progress,,,,April,4,
+2025-04-25,Riya Sharma,Megha Iyer,HTMEIY4,Shreya Khan,SK_Lead472,Walk-in,Converted,2025-04-30,2025-05-10,550.0,April,4,5.0
+2025-04-25,Arpit Khanna,Rahul Mehta,HTRAME1,Harsh Arora,HA_Lead473,Walk-in,Converted,2025-04-30,2025-05-10,600.0,April,4,5.0
+2025-04-28,Aman Verma,Priya Khanna,HTPRKH2,Aditya Khan,AK_Lead474,Naukri,Converted,2025-05-12,2025-05-22,850.0,April,4,14.0
+2025-04-28,Riya Sharma,Karan Malhotra,HTKAMA1,Rohan Arora,RA_Lead475,Company Website,Converted,2025-05-02,2025-05-12,800.0,April,4,4.0
+2025-04-28,Arpit Khanna,Pooja Nair,HTPONA4,Yash Nair,YN_Lead476,Naukri,Converted,2025-05-10,2025-05-20,1000.0,April,4,12.0
+2025-04-28,Riya Sharma,Simran Kaur,HTSIKA2,Manish Pandey,MP_Lead477,Company Website,Converted,2025-05-08,2025-05-18,700.0,April,4,10.0
+2025-04-28,Priya Singh,Arjun Reddy,HTARRE1,Kabir Tiwari,KT_Lead478,LinkedIn,In Progress,,,,April,4,
+2025-04-29,Dev Malhotra,Neha Verma,HTNEVE2,Kritika Menon,KM_Lead479,LinkedIn,Converted,2025-05-04,2025-05-14,500.0,April,4,5.0
+2025-04-29,Priya Singh,Anjali Desai,HTANDE4,Ritika Pandey,RP_Lead480,LinkedIn,Converted,2025-05-02,2025-05-12,950.0,April,4,3.0
+2025-04-29,Riya Sharma,Aditya Joshi,HTADJO3,Priyanka Khan,PK_Lead481,LinkedIn,Converted,2025-05-05,2025-05-15,550.0,April,4,6.0
+2025-04-29,Priya Singh,Kavya Menon,HTKAME2,Rahul Kulkarni,RK_Lead482,Naukri,Not Converted,,,,April,4,
+2025-04-30,Aman Verma,Nitin Agarwal,HTNIAG3,Krishna Pandey,KP_Lead483,Referral,Not Converted,,,,April,4,
+2025-04-30,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Pandey,AP_Lead484,Company Website,Not Converted,,,,April,4,
+2025-04-30,Priya Singh,Anjali Desai,HTANDE4,Rohan Menon,RM_Lead485,Walk-in,Not Converted,,,,April,4,
+2025-04-30,Aman Verma,Nitin Agarwal,HTNIAG3,Sara Khan,SK_Lead486,Consultancy,Converted,2025-05-10,2025-05-20,750.0,April,4,10.0
+2025-04-30,Riya Sharma,Aditya Joshi,HTADJO3,Yash Chatterjee,YC_Lead487,Consultancy,Not Converted,,,,April,4,
+2025-05-01,Arpit Khanna,Vikas Arora,HTVIAR3,Navya Joshi,NJ_Lead488,LinkedIn,Converted,2025-05-05,2025-05-15,550.0,May,5,4.0
+2025-05-01,Dev Malhotra,Neha Verma,HTNEVE2,Meher Desai,MD_Lead489,Company Website,Not Converted,,,,May,5,
+2025-05-01,Arpit Khanna,Pooja Nair,HTPONA4,Navya Sharma,NS_Lead490,LinkedIn,Not Converted,,,,May,5,
+2025-05-01,Riya Sharma,Karan Malhotra,HTKAMA1,Ishaan Iyer,II_Lead491,Consultancy,Converted,2025-05-05,2025-05-15,650.0,May,5,4.0
+2025-02-05,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vivaan Saxena,VS_Lead492,Naukri,Not Converted,,,,February,2,
+2025-05-02,Riya Sharma,Aditya Joshi,HTADJO3,Tanya Mehta,TM_Lead493,LinkedIn,Not Converted,,,,May,5,
+2025-05-02,Aman Verma,Nitin Agarwal,HTNIAG3,Arjun Joshi,AJ_Lead494,Consultancy,In Progress,,,,May,5,
+2025-05-02,Dev Malhotra,Neha Verma,HTNEVE2,Varun Saxena,VS_Lead495,Consultancy,Converted,2025-05-06,2025-05-16,1000.0,May,5,4.0
+2025-05-02,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ritika Jain,RJ_Lead496,LinkedIn,Converted,2025-05-09,2025-05-19,800.0,May,5,7.0
+2025-05-05,Arpit Khanna,Pooja Nair,HTPONA4,Krishna Verma,KV_Lead497,LinkedIn,Converted,2025-05-18,2025-05-28,700.0,May,5,13.0
+2025-05-05,Arpit Khanna,Rahul Mehta,HTRAME1,Siddharth Arora,SA_Lead498,Referral,Converted,2025-05-10,2025-05-20,700.0,May,5,5.0
+2025-05-05,Priya Singh,Deepak Yadav,HTDEYA3,Muskan Verma,MV_Lead499,Referral,Converted,2025-05-11,2025-05-21,650.0,May,5,6.0
+2025-05-05,Arpit Khanna,Rahul Mehta,HTRAME1,Tanya Bose,TB_Lead500,Walk-in,Converted,2025-05-13,2025-05-23,850.0,May,5,8.0
+2025-05-06,Arpit Khanna,Pooja Nair,HTPONA4,Mohit Chatterjee,MC_Lead501,Consultancy,Converted,2025-05-10,2025-05-20,800.0,May,5,4.0
+2025-05-06,Riya Sharma,Karan Malhotra,HTKAMA1,Sai Bose,SB_Lead502,LinkedIn,Converted,2025-05-15,2025-05-25,550.0,May,5,9.0
+2025-05-06,Arpit Khanna,Rahul Mehta,HTRAME1,Saanvi Pandey,SP_Lead503,LinkedIn,Converted,2025-05-19,2025-05-29,800.0,May,5,13.0
+2025-06-05,Priya Singh,Anjali Desai,HTANDE4,Aarav Menon,AM_Lead504,Naukri,Converted,2025-05-10,2025-05-20,1000.0,June,6,-26.0
+2025-05-06,Arpit Khanna,Pooja Nair,HTPONA4,Sai Yadav,SY_Lead505,Company Website,Not Converted,,,,May,5,
+2025-05-07,Riya Sharma,Aditya Joshi,HTADJO3,Ayush Das,AD_Lead506,LinkedIn,Not Converted,,,,May,5,
+2025-05-07,Dev Malhotra,Amit Shah,HTAMSH1,Riya Menon,RM_Lead507,Referral,In Progress,,,,May,5,
+2025-05-07,Dev Malhotra,Amit Shah,HTAMSH1,Sai Khan,SK_Lead508,LinkedIn,Converted,2025-05-12,2025-05-22,850.0,May,5,5.0
+2025-05-07,Aman Verma,Saurabh Gupta,HTSAGU1,Vivaan Verma,VV_Lead509,Referral,Converted,2025-05-13,2025-05-23,800.0,May,5,6.0
+2025-08-05,Dev Malhotra,Neha Verma,HTNEVE2,Sai Desai,SD_Lead510,Referral,Converted,2025-05-11,2025-05-21,700.0,August,8,-86.0
+2025-05-08,Aman Verma,Priya Khanna,HTPRKH2,Meher Reddy,MR_Lead511,Referral,Converted,2025-05-18,2025-05-28,700.0,May,5,10.0
+2025-05-08,Riya Sharma,Karan Malhotra,HTKAMA1,Harsh Desai,HD_Lead512,LinkedIn,Converted,2025-05-12,2025-05-22,1000.0,May,5,4.0
+2025-05-08,Dev Malhotra,Neha Verma,HTNEVE2,Manish Bose,MB_Lead513,Consultancy,Converted,2025-05-11,2025-05-21,850.0,May,5,3.0
+2025-05-08,Arpit Khanna,Rahul Mehta,HTRAME1,Vihaan Mehta,VM_Lead514,Naukri,Not Converted,,,,May,5,
+2025-05-09,Riya Sharma,Megha Iyer,HTMEIY4,Tanya Khan,TK_Lead515,Company Website,Converted,2025-05-19,2025-05-29,900.0,May,5,10.0
+2025-09-05,Arpit Khanna,Sneha Kapoor,HTSNKA2,Sara Kulkarni,SK_Lead516,Naukri,Converted,2025-05-20,2025-05-30,500.0,September,9,-108.0
+2025-05-09,Arpit Khanna,Vikas Arora,HTVIAR3,Aditya Kapoor,AK_Lead517,LinkedIn,Converted,2025-05-19,2025-05-29,650.0,May,5,10.0
+2025-05-09,Arpit Khanna,Rahul Mehta,HTRAME1,Riya Verma,RV_Lead518,Consultancy,Not Converted,,,,May,5,
+2025-05-12,Priya Singh,Anjali Desai,HTANDE4,Harsh Jain,HJ_Lead519,Company Website,Converted,2025-05-16,2025-05-26,900.0,May,5,4.0
+2025-05-12,Dev Malhotra,Rohit Bansal,HTROBA3,Sara Verma,SV_Lead520,Consultancy,Converted,2025-05-15,2025-05-25,700.0,May,5,3.0
+2025-05-12,Riya Sharma,Aditya Joshi,HTADJO3,Diya Arora,DA_Lead521,Referral,Converted,2025-05-25,2025-06-04,550.0,May,5,13.0
+2025-12-05,Dev Malhotra,Neha Verma,HTNEVE2,Shreya Jain,SJ_Lead522,Naukri,Not Converted,,,,December,12,
+2025-05-13,Arpit Khanna,Pooja Nair,HTPONA4,Vihaan Reddy,VR_Lead523,Consultancy,Converted,2025-05-27,2025-06-06,850.0,May,5,14.0
+2025-05-13,Arpit Khanna,Pooja Nair,HTPONA4,Priyanka Tiwari,PT_Lead524,Referral,Converted,2025-05-20,2025-05-30,550.0,May,5,7.0
+2025-05-13,Dev Malhotra,Rohit Bansal,HTROBA3,Varun Desai,VD_Lead525,LinkedIn,In Progress,,,,May,5,
+2025-05-13,Dev Malhotra,Neha Verma,HTNEVE2,Neha Tiwari,NT_Lead526,Company Website,Converted,2025-05-16,2025-05-26,700.0,May,5,3.0
+2025-05-13,Dev Malhotra,Neha Verma,HTNEVE2,Ritika Sharma,RS_Lead527,Walk-in,Not Converted,,,,May,5,
+2025-05-14,Priya Singh,Anjali Desai,HTANDE4,Pooja Joshi,PJ_Lead528,Consultancy,Converted,2025-05-23,2025-06-02,700.0,May,5,9.0
+2025-05-14,Arpit Khanna,Sneha Kapoor,HTSNKA2,Varun Gupta,VG_Lead529,Company Website,Not Converted,,,,May,5,
+2025-05-14,Dev Malhotra,Neha Verma,HTNEVE2,Kabir Kapoor,KK_Lead530,LinkedIn,Converted,2025-05-18,2025-05-28,950.0,May,5,4.0
+2025-05-14,Riya Sharma,Karan Malhotra,HTKAMA1,Arjun Desai,AD_Lead531,Naukri,Converted,2025-05-29,2025-06-08,900.0,May,5,15.0
+2025-05-15,Arpit Khanna,Pooja Nair,HTPONA4,Krishna Tiwari,KT_Lead532,Walk-in,Converted,2025-05-29,2025-06-08,800.0,May,5,14.0
+2025-05-15,Arpit Khanna,Pooja Nair,HTPONA4,Arjun Saxena,AS_Lead533,Company Website,Converted,2025-05-19,2025-05-29,900.0,May,5,4.0
+2025-05-15,Arpit Khanna,Sneha Kapoor,HTSNKA2,Riya Tiwari,RT_Lead534,Company Website,Not Converted,,,,May,5,
+2025-05-15,Dev Malhotra,Neha Verma,HTNEVE2,Sara Reddy,SR_Lead535,Referral,Converted,2025-05-24,2025-06-03,900.0,May,5,9.0
+2025-05-15,Dev Malhotra,Neha Verma,HTNEVE2,Vivaan Menon,VM_Lead536,LinkedIn,Converted,2025-05-20,2025-05-30,900.0,May,5,5.0
+2025-05-16,Priya Singh,Anjali Desai,HTANDE4,Tanya Joshi,TJ_Lead537,Company Website,Converted,2025-05-31,2025-06-10,900.0,May,5,15.0
+2025-05-16,Dev Malhotra,Amit Shah,HTAMSH1,Saanvi Khan,SK_Lead538,Referral,Converted,2025-05-27,2025-06-06,850.0,May,5,11.0
+2025-05-16,Arpit Khanna,Rahul Mehta,HTRAME1,Ira Reddy,IR_Lead539,Consultancy,Converted,2025-05-30,2025-06-09,1000.0,May,5,14.0
+2025-05-16,Aman Verma,Saurabh Gupta,HTSAGU1,Siddharth Pandey,SP_Lead540,LinkedIn,Converted,2025-05-28,2025-06-07,1000.0,May,5,12.0
+2025-05-19,Aman Verma,Saurabh Gupta,HTSAGU1,Rohan Chatterjee,RC_Lead541,Company Website,Converted,2025-05-22,2025-06-01,600.0,May,5,3.0
+2025-05-19,Priya Singh,Deepak Yadav,HTDEYA3,Saanvi Kulkarni,SK_Lead542,LinkedIn,Converted,2025-05-29,2025-06-08,750.0,May,5,10.0
+2025-05-19,Dev Malhotra,Neha Verma,HTANDE4,Mohit Patel,MP_Lead543,Company Website,In Progress,,,,May,5,
+2025-05-19,Arpit Khanna,Rahul Mehta,HTRAME1,Kabir Arora,KA_Lead544,LinkedIn,Not Converted,,,,May,5,
+2025-05-19,Arpit Khanna,Pooja Nair,HTPONA4,Ananya Gupta,AG_Lead545,Referral,Converted,2025-05-24,2025-06-03,650.0,May,5,5.0
+2025-05-20,Aman Verma,Priya Khanna,HTPRKH2,Pooja Menon,PM_Lead546,Referral,Converted,2025-05-26,2025-06-05,700.0,May,5,6.0
+2025-05-20,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Kulkarni,NK_Lead547,Referral,Converted,2025-05-27,2025-06-06,700.0,May,5,7.0
+2025-05-20,Riya Sharma,Aditya Joshi,HTADJO3,Myra Joshi,MJ_Lead548,Referral,Converted,2025-05-25,2025-06-04,700.0,May,5,5.0
+2025-05-20,Dev Malhotra,Neha Verma,HTNEVE2,Vihaan Bose,VB_Lead549,Naukri,Converted,2025-05-24,2025-06-03,500.0,May,5,4.0
+2025-05-21,Arpit Khanna,Rahul Mehta,HTRAME1,Arjun Tiwari,AT_Lead550,Referral,Converted,2025-05-29,2025-06-08,850.0,May,5,8.0
+2025-05-21,Arpit Khanna,Sneha Kapoor,HTSNKA2,Tanya Saxena,TS_Lead551,LinkedIn,In Progress,,,,May,5,
+2025-05-21,Arpit Khanna,Sneha Kapoor,HTSNKA2,Myra Patel,MP_Lead552,Referral,Converted,2025-05-30,2025-06-09,750.0,May,5,9.0
+2025-05-21,Arpit Khanna,Pooja Nair,HTPONA4,Ritika Malhotra,RM_Lead553,LinkedIn,Converted,2025-06-02,2025-06-12,900.0,May,5,12.0
+2025-05-21,Priya Singh,Arjun Reddy,HTARRE1,Meher Sharma,MS_Lead554,Company Website,Converted,2025-05-27,2025-06-06,800.0,May,5,6.0
+2025-05-22,Aman Verma,Saurabh Gupta,HTSAGU1,Pooja Kulkarni,PK_Lead555,Referral,Converted,2025-06-06,2025-06-16,500.0,May,5,15.0
+2025-05-22,Arpit Khanna,Vikas Arora,HTVIAR3,Ishaan Patel,IP_Lead556,Company Website,Converted,2025-06-01,2025-06-11,550.0,May,5,10.0
+2025-05-22,Priya Singh,Anjali Desai,HTANDE4,Tanya Patel,TP_Lead557,Referral,Converted,2025-06-03,2025-06-13,700.0,May,5,12.0
+2025-05-22,Dev Malhotra,Neha Verma,HTNEVE2,Harsh Kulkarni,HK_Lead558,Company Website,Converted,2025-06-04,2025-06-14,750.0,May,5,13.0
+2025-05-23,Riya Sharma,Karan Malhotra,HTKAMA1,Sai Kapoor,SK_Lead559,Consultancy,Converted,2025-06-05,2025-06-15,900.0,May,5,13.0
+2025-05-23,Priya Singh,Anjali Desai,HTANDE4,Kritika Reddy,KR_Lead560,Naukri,Converted,2025-06-01,2025-06-11,550.0,May,5,9.0
+2025-05-23,Dev Malhotra,Neha Verma,HTNEVE2,Manish Das,MD_Lead561,Company Website,Not Converted,,,,May,5,
+2025-05-23,Priya Singh,Kavya Menon,HTKAME2,Meher Khan,MK_Lead562,Naukri,Not Converted,,,,May,5,
+2025-05-23,Priya Singh,Anjali Desai,HTANDE4,Diya Yadav,DY_Lead563,Consultancy,Converted,2025-06-03,2025-06-13,950.0,May,5,11.0
+2025-05-26,Priya Singh,Kavya Menon,HTKAME2,Sara Mehta,SM_Lead564,Company Website,In Progress,,,,May,5,
+2025-05-26,Arpit Khanna,Pooja Nair,HTPONA4,Neha Bose,NB_Lead565,Referral,Converted,2025-05-29,2025-06-08,650.0,May,5,3.0
+2025-05-26,Dev Malhotra,Amit Shah,HTAMSH1,Mohit Reddy,MR_Lead566,Consultancy,Converted,2025-06-03,2025-06-13,950.0,May,5,8.0
+2025-05-26,Dev Malhotra,Neha Verma,HTNEVE2,Arjun Sharma,AS_Lead567,Referral,Converted,2025-06-04,2025-06-14,700.0,May,5,9.0
+2025-05-27,Aman Verma,Saurabh Gupta,HTSAGU1,Diya Reddy,DR_Lead568,Walk-in,Not Converted,,,,May,5,
+2025-05-27,Dev Malhotra,Amit Shah,HTAMSH1,Myra Desai,MD_Lead569,Naukri,Converted,2025-06-09,2025-06-19,950.0,May,5,13.0
+2025-05-27,Dev Malhotra,Rohit Bansal,HTROBA3,Rahul Verma,RV_Lead570,LinkedIn,Not Converted,,,,May,5,
+2025-05-27,Priya Singh,Arjun Reddy,HTARRE1,Harsh Menon,HM_Lead571,LinkedIn,Converted,2025-06-03,2025-06-13,900.0,May,5,7.0
+2025-05-27,Dev Malhotra,Neha Verma,HTNEVE2,Deepak Sharma,DS_Lead572,Consultancy,Converted,2025-06-08,2025-06-18,700.0,May,5,12.0
+2025-05-28,Arpit Khanna,Rahul Mehta,HTRAME1,Aarav Khan,AK_Lead573,Referral,Converted,2025-06-06,2025-06-16,850.0,May,5,9.0
+2025-05-28,Arpit Khanna,Pooja Nair,HTPONA4,Sara Das,SD_Lead574,Referral,Not Converted,,,,May,5,
+2025-05-28,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Mehta,NM_Lead575,LinkedIn,Converted,2025-06-05,2025-06-15,600.0,May,5,8.0
+2025-05-28,Dev Malhotra,Neha Verma,HTNEVE2,Vihaan Saxena,VS_Lead576,Naukri,Not Converted,,,,May,5,
+2025-05-29,Dev Malhotra,Neha Verma,HTNEVE2,Tanvi Patel,TP_Lead577,Consultancy,Converted,2025-06-03,2025-06-13,500.0,May,5,5.0
+2025-05-29,Dev Malhotra,Amit Shah,HTAMSH1,Tanvi Reddy,TR_Lead578,Referral,Converted,2025-06-01,2025-06-11,550.0,May,5,3.0
+2025-05-29,Aman Verma,Saurabh Gupta,HTSAGU1,Ayush Malhotra,AM_Lead579,Naukri,Converted,2025-06-11,2025-06-21,800.0,May,5,13.0
+2025-05-29,Priya Singh,Anjali Desai,HTANDE4,Sai Menon,SM_Lead580,Consultancy,Converted,2025-06-11,2025-06-21,750.0,May,5,13.0
+2025-05-29,Dev Malhotra,Neha Verma,HTNEVE2,Priyanka Desai,PD_Lead581,Referral,Converted,2025-06-02,2025-06-12,600.0,May,5,4.0
+2025-05-30,Priya Singh,Deepak Yadav,HTDEYA3,Kabir Sharma,KS_Lead582,Naukri,Converted,2025-06-05,2025-06-15,900.0,May,5,6.0
+2025-05-30,Priya Singh,Anjali Desai,HTANDE4,Harsh Verma,HV_Lead583,Naukri,Converted,2025-06-10,2025-06-20,750.0,May,5,11.0
+2025-05-30,Arpit Khanna,Pooja Nair,HTPONA4,Aisha Bose,AB_Lead584,Naukri,Not Converted,,,,May,5,
+2025-05-30,Dev Malhotra,Neha Verma,HTNEVE2,Manish Joshi,MJ_Lead585,LinkedIn,Not Converted,,,,May,5,
+2025-06-02,Riya Sharma,Karan Malhotra,HTKAMA1,Manish Singh,MS_Lead586,Consultancy,Not Converted,,,,June,6,
+2025-06-02,Priya Singh,Arjun Reddy,HTARRE1,Tanvi Chatterjee,TC_Lead587,Naukri,In Progress,,,,June,6,
+2025-02-06,Priya Singh,Anjali Desai,HTANDE4,Navya Gupta,NG_Lead588,LinkedIn,Converted,2025-06-07,2025-06-17,500.0,February,2,121.0
+2025-06-02,Aman Verma,Priya Khanna,HTPRKH2,Rahul Gupta,RG_Lead589,LinkedIn,Converted,2025-06-05,2025-06-15,600.0,June,6,3.0
+2025-06-03,Arpit Khanna,Pooja Nair,HTPONA4,Siddharth Verma,SV_Lead590,Consultancy,Converted,2025-06-18,2025-06-28,1000.0,June,6,15.0
+2025-06-03,Aman Verma,Priya Khanna,HTPRKH2,Ayush Kapoor,AK_Lead591,LinkedIn,Converted,2025-06-17,2025-06-27,700.0,June,6,14.0
+2025-06-03,Priya Singh,Kavya Menon,HTKAME2,Aarav Arora,AA_Lead592,Naukri,Converted,2025-06-16,2025-06-26,750.0,June,6,13.0
+2025-06-03,Aman Verma,Nitin Agarwal,HTNIAG3,Myra Kapoor,MK_Lead593,Referral,Converted,2025-06-09,2025-06-19,850.0,June,6,6.0
+2025-03-06,Priya Singh,Anjali Desai,HTANDE4,Vivaan Das,VD_Lead594,Referral,Not Converted,,,,March,3,
+2025-06-04,Priya Singh,Arjun Reddy,HTARRE1,Tanvi Sharma,TS_Lead595,Referral,Converted,2025-06-18,2025-06-28,1000.0,June,6,14.0
+2025-06-04,Priya Singh,Arjun Reddy,HTARRE1,Saanvi Yadav,SY_Lead596,Referral,Converted,2025-06-16,2025-06-26,750.0,June,6,12.0
+2025-06-04,Priya Singh,Deepak Yadav,HTDEYA3,Navya Yadav,NY_Lead597,Consultancy,Converted,2025-06-18,2025-06-28,850.0,June,6,14.0
+2025-06-04,Priya Singh,Arjun Reddy,HTARRE1,Deepak Desai,DD_Lead598,Walk-in,Not Converted,,,,June,6,
+2025-06-05,Riya Sharma,Megha Iyer,HTMEIY4,Ishaan Verma,IV_Lead599,Company Website,In Progress,,,,June,6,
+2025-05-06,Riya Sharma,Simran Kaur,HTSIKA2,Aisha Desai,AD_Lead600,Consultancy,Converted,2025-06-16,2025-06-26,800.0,May,5,41.0
+2025-06-05,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Tiwari,AT_Lead601,Referral,Converted,2025-06-10,2025-06-20,950.0,June,6,5.0
+2025-06-05,Arpit Khanna,Pooja Nair,HTPONA4,Diya Verma,DV_Lead602,Naukri,Converted,2025-06-10,2025-06-20,900.0,June,6,5.0
+2025-06-05,Dev Malhotra,Amit Shah,HTAMSH1,Ananya Das,AD_Lead603,Naukri,Converted,2025-06-15,2025-06-25,800.0,June,6,10.0
+2025-06-06,Riya Sharma,Karan Malhotra,HTKAMA1,Saanvi Singh,SS_Lead604,LinkedIn,Converted,2025-06-21,2025-07-01,850.0,June,6,15.0
+2025-06-06,Riya Sharma,Simran Kaur,HTSIKA2,Rohan Iyer,RI_Lead605,Naukri,Converted,2025-06-21,2025-07-01,750.0,June,6,15.0
+2025-06-06,Riya Sharma,Megha Iyer,HTMEIY4,Diya Pandey,DP_Lead606,Referral,Converted,2025-06-13,2025-06-23,800.0,June,6,7.0
+2025-06-06,Dev Malhotra,Amit Shah,HTAMSH1,Deepak Nair,DN_Lead607,Company Website,Converted,2025-06-21,2025-07-01,900.0,June,6,15.0
+2025-06-09,Priya Singh,Anjali Desai,HTANDE4,Deepak Bose,DB_Lead608,Consultancy,Not Converted,,,,June,6,
+2025-06-09,Dev Malhotra,Rohit Bansal,HTROBA3,Ritika Chatterjee,RC_Lead609,LinkedIn,Not Converted,,,,June,6,
+2025-06-09,Priya Singh,Arjun Reddy,HTARRE1,Mohit Bose,MB_Lead610,Naukri,In Progress,,,,June,6,
+2025-06-09,Riya Sharma,Aditya Joshi,HTADJO3,Myra Nair,MN_Lead611,Referral,Not Converted,,,,June,6,
+2025-09-06,Arpit Khanna,Vikas Arora,HTVIAR3,Navya Singh,NS_Lead612,Naukri,Converted,2025-06-14,2025-06-24,1000.0,September,9,-84.0
+2025-06-10,Dev Malhotra,Neha Verma,HTNEVE2,Aditya Menon,AM_Lead613,LinkedIn,Converted,2025-06-14,2025-06-24,850.0,June,6,4.0
+2025-06-10,Priya Singh,Deepak Yadav,HTDEYA3,Pooja Mehta,PM_Lead614,Consultancy,Not Converted,,,,June,6,
+2025-06-10,Arpit Khanna,Vikas Arora,HTVIAR3,Mohit Pandey,MP_Lead615,Referral,Converted,2025-06-13,2025-06-23,550.0,June,6,3.0
+2025-06-10,Arpit Khanna,Pooja Nair,HTPONA4,Saanvi Saxena,SS_Lead616,Referral,Converted,2025-06-25,2025-07-05,900.0,June,6,15.0
+2025-06-11,Arpit Khanna,Sneha Kapoor,HTSNKA2,Manish Saxena,MS_Lead617,Walk-in,In Progress,,,,June,6,
+2025-11-06,Riya Sharma,Karan Malhotra,HTKAMA1,Diya Tiwari,DT_Lead618,Naukri,Converted,2025-06-23,2025-07-03,700.0,November,11,-136.0
+2025-06-11,Arpit Khanna,Rahul Mehta,HTRAME1,Varun Nair,VN_Lead619,Consultancy,In Progress,,,,June,6,
+2025-06-11,Priya Singh,Kavya Menon,HTKAME2,Ira Yadav,IY_Lead620,LinkedIn,Not Converted,,,,June,6,
+2025-06-11,Dev Malhotra,Amit Shah,HTAMSH1,Varun Malhotra,VM_Lead621,Consultancy,Converted,2025-06-20,2025-06-30,800.0,June,6,9.0
+2025-06-12,Arpit Khanna,Sneha Kapoor,HTSNKA2,Aisha Gupta,AG_Lead622,Naukri,Converted,2025-06-26,2025-07-06,700.0,June,6,14.0
+2025-06-12,Dev Malhotra,Amit Shah,HTAMSH1,Vihaan Arora,VA_Lead623,Naukri,Converted,2025-06-27,2025-07-07,700.0,June,6,15.0
+2025-12-06,Dev Malhotra,Neha Verma,HTNEVE2,Aarav Malhotra,AM_Lead624,Consultancy,In Progress,,,,December,12,
+2025-06-12,Riya Sharma,Karan Malhotra,HTKAMA1,Sara Iyer,SI_Lead625,Referral,Converted,2025-06-16,2025-06-26,900.0,June,6,4.0
+2025-06-13,Priya Singh,Anjali Desai,HTANDE4,Aisha Iyer,AI_Lead626,Consultancy,Not Converted,,,,June,6,
+2025-06-13,Priya Singh,Anjali Desai,HTANDE4,Muskan Malhotra,MM_Lead627,Consultancy,Converted,2025-06-28,2025-07-08,700.0,June,6,15.0
+2025-06-13,Dev Malhotra,Neha Verma,HTNEVE2,Ayush Iyer,AI_Lead628,Consultancy,In Progress,,,,June,6,
+2025-06-13,Dev Malhotra,Neha Verma,HTNEVE2,Aisha Jain,AJ_Lead629,Consultancy,Converted,2025-06-24,2025-07-04,800.0,June,6,11.0
+2025-06-13,Riya Sharma,Simran Kaur,HTSIKA2,Nikhil Verma,NV_Lead630,Naukri,Converted,2025-06-22,2025-07-02,650.0,June,6,9.0
+2025-06-16,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Tiwari,NT_Lead631,Naukri,Converted,2025-07-01,2025-07-11,1000.0,June,6,15.0
+2025-06-16,Dev Malhotra,Neha Verma,HTNEVE2,Manish Khan,MK_Lead632,LinkedIn,Converted,2025-06-19,2025-06-29,600.0,June,6,3.0
+2025-06-16,Priya Singh,Deepak Yadav,HTDEYA3,Shreya Kapoor,SK_Lead633,Referral,Not Converted,,,,June,6,
+2025-06-16,Arpit Khanna,Sneha Kapoor,HTSNKA2,Rahul Jain,RJ_Lead634,Referral,Converted,2025-06-22,2025-07-02,850.0,June,6,6.0
+2025-06-17,Aman Verma,Nitin Agarwal,HTNIAG3,Saanvi Desai,SD_Lead635,Consultancy,Not Converted,,,,June,6,
+2025-06-17,Dev Malhotra,Neha Verma,HTNEVE2,Varun Reddy,VR_Lead636,LinkedIn,Converted,2025-06-24,2025-07-04,950.0,June,6,7.0
+2025-06-17,Dev Malhotra,Amit Shah,HTAMSH1,Kritika Pandey,KP_Lead637,Company Website,Converted,2025-07-01,2025-07-11,750.0,June,6,14.0
+2025-06-17,Riya Sharma,Simran Kaur,HTSIKA2,Aisha Pandey,AP_Lead638,Company Website,Converted,2025-06-30,2025-07-10,750.0,June,6,13.0
+2025-06-17,Riya Sharma,Simran Kaur,HTSIKA2,Ishaan Chatterjee,IC_Lead639,LinkedIn,Converted,2025-06-22,2025-07-02,850.0,June,6,5.0
+2025-06-18,Riya Sharma,Aditya Joshi,HTADJO3,Sara Desai,SD_Lead640,Company Website,Converted,2025-06-22,2025-07-02,500.0,June,6,4.0
+2025-06-18,Arpit Khanna,Pooja Nair,HTPONA4,Aarav Patel,AP_Lead641,Company Website,Converted,2025-07-03,2025-07-13,750.0,June,6,15.0
+2025-06-18,Riya Sharma,Megha Iyer,HTMEIY4,Mohit Malhotra,MM_Lead642,LinkedIn,Converted,2025-06-30,2025-07-10,700.0,June,6,12.0
+2025-06-18,Riya Sharma,Karan Malhotra,HTKAMA1,Diya Desai,DD_Lead643,Naukri,Converted,2025-07-02,2025-07-12,1000.0,June,6,14.0
+2025-06-19,Dev Malhotra,Neha Verma,HTNEVE2,Arjun Kapoor,AK_Lead644,Consultancy,Not Converted,,,,June,6,
+2025-06-19,Arpit Khanna,Pooja Nair,HTPONA4,Muskan Arora,MA_Lead645,Naukri,In Progress,,,,June,6,
+2025-06-19,Dev Malhotra,Amit Shah,HTAMSH1,Muskan Kulkarni,MK_Lead646,Consultancy,Converted,2025-07-04,2025-07-14,600.0,June,6,15.0
+2025-06-19,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vihaan Patel,VP_Lead647,Company Website,In Progress,,,,June,6,
+2025-06-19,Aman Verma,Saurabh Gupta,HTSAGU1,Vihaan Khan,VK_Lead648,Naukri,Converted,2025-06-22,2025-07-02,700.0,June,6,3.0
+2025-06-20,Priya Singh,Kavya Menon,HTKAME2,Ira Khan,IK_Lead649,LinkedIn,Converted,2025-07-05,2025-07-15,500.0,June,6,15.0
+2025-06-20,Arpit Khanna,Sneha Kapoor,HTSNKA2,Kabir Malhotra,KM_Lead650,Consultancy,In Progress,,,,June,6,
+2025-06-20,Arpit Khanna,Vikas Arora,HTVIAR3,Shreya Verma,SV_Lead651,LinkedIn,In Progress,,,,June,6,
+2025-06-20,Arpit Khanna,Pooja Nair,HTPONA4,Riya Khan,RK_Lead652,Referral,Converted,2025-06-29,2025-07-09,550.0,June,6,9.0
+2025-06-23,Arpit Khanna,Rahul Mehta,HTRAME1,Ira Sharma,IS_Lead653,Referral,In Progress,,,,June,6,
+2025-06-23,Aman Verma,Saurabh Gupta,HTSAGU1,Muskan Patel,MP_Lead654,Referral,Converted,2025-06-26,2025-07-06,1000.0,June,6,3.0
+2025-06-23,Dev Malhotra,Neha Verma,HTNEVE2,Ishaan Das,ID_Lead655,Naukri,Converted,2025-07-01,2025-07-11,550.0,June,6,8.0
+2025-06-23,Riya Sharma,Megha Iyer,HTMEIY4,Kritika Khan,KK_Lead656,Naukri,Converted,2025-06-27,2025-07-07,750.0,June,6,4.0
+2025-06-24,Arpit Khanna,Rahul Mehta,HTRAME1,Neha Malhotra,NM_Lead657,Referral,Converted,2025-07-07,2025-07-17,700.0,June,6,13.0
+2025-06-24,Arpit Khanna,Pooja Nair,HTPONA4,Riya Joshi,RJ_Lead658,Referral,Converted,2025-06-27,2025-07-07,800.0,June,6,3.0
+2025-06-24,Priya Singh,Anjali Desai,HTANDE4,Aarav Yadav,AY_Lead659,Naukri,Converted,2025-07-07,2025-07-17,900.0,June,6,13.0
+2025-06-24,Dev Malhotra,Neha Verma,HTNEVE2,Pooja Desai,PD_Lead660,Referral,Converted,2025-06-27,2025-07-07,900.0,June,6,3.0
+2025-06-24,Arpit Khanna,Pooja Nair,HTPONA4,Rahul Desai,RD_Lead661,Naukri,Converted,2025-07-05,2025-07-15,900.0,June,6,11.0
+2025-06-25,Riya Sharma,Simran Kaur,HTSIKA2,Deepak Das,DD_Lead662,Consultancy,Not Converted,,,,June,6,
+2025-06-25,Dev Malhotra,Amit Shah,HTAMSH1,Varun Tiwari,VT_Lead663,Walk-in,Not Converted,,,,June,6,
+2025-06-25,Riya Sharma,Megha Iyer,HTMEIY4,Kritika Iyer,KI_Lead664,Naukri,Not Converted,,,,June,6,
+2025-06-25,Dev Malhotra,Neha Verma,HTNEVE2,Rahul Arora,RA_Lead665,Company Website,In Progress,,,,June,6,
+2025-06-26,Riya Sharma,Karan Malhotra,HTKAMA1,Pooja Tiwari,PT_Lead666,Naukri,Converted,2025-07-05,2025-07-15,1000.0,June,6,9.0
+2025-06-26,Dev Malhotra,Neha Verma,HTNEVE2,Saanvi Nair,SN_Lead667,Referral,Converted,2025-07-05,2025-07-15,900.0,June,6,9.0
+2025-06-26,Arpit Khanna,Pooja Nair,HTPONA4,Diya Patel,DP_Lead668,LinkedIn,Converted,2025-07-02,2025-07-12,750.0,June,6,6.0
+2025-06-26,Dev Malhotra,Neha Verma,HTNEVE2,Vivaan Nair,VN_Lead669,Consultancy,Not Converted,,,,June,6,
+2025-06-26,Arpit Khanna,Pooja Nair,HTPONA4,Aisha Menon,AM_Lead670,Referral,Converted,2025-07-06,2025-07-16,800.0,June,6,10.0
+2025-06-27,Priya Singh,Deepak Yadav,HTDEYA3,Neha Das,ND_Lead671,Naukri,Converted,2025-07-04,2025-07-14,800.0,June,6,7.0
+2025-06-27,Riya Sharma,Megha Iyer,HTMEIY4,Tanya Gupta,TG_Lead672,LinkedIn,Converted,2025-07-04,2025-07-14,500.0,June,6,7.0
+2025-06-27,Arpit Khanna,Pooja Nair,HTPONA4,Arjun Bose,AB_Lead673,Company Website,Converted,2025-07-11,2025-07-21,800.0,June,6,14.0
+2025-06-27,Arpit Khanna,Vikas Arora,HTVIAR3,Tanya Arora,TA_Lead674,LinkedIn,Not Converted,,,,June,6,
+2025-06-30,Riya Sharma,Karan Malhotra,HTKAMA1,Harsh Kapoor,HK_Lead675,Naukri,In Progress,,,,June,6,
+2025-06-30,Arpit Khanna,Pooja Nair,HTPONA4,Ira Joshi,IJ_Lead676,Consultancy,Converted,2025-07-11,2025-07-21,500.0,June,6,11.0
+2025-06-30,Priya Singh,Anjali Desai,HTANDE4,Arjun Patel,AP_Lead677,Naukri,Converted,2025-07-15,2025-07-25,850.0,June,6,15.0
+2025-06-30,Aman Verma,Nitin Agarwal,HTNIAG3,Navya Chatterjee,NC_Lead678,Referral,Not Converted,,,,June,6,
+2025-06-30,Arpit Khanna,Pooja Nair,HTPONA4,Yash Gupta,YG_Lead679,Naukri,Converted,2025-07-09,2025-07-19,750.0,June,6,9.0
+2025-07-01,Dev Malhotra,Neha Verma,HTNEVE2,Ayush Gupta,AG_Lead680,Referral,Converted,2025-07-04,2025-07-14,750.0,July,7,3.0
+2025-07-01,Arpit Khanna,Rahul Mehta,HTRAME1,Vivaan Chatterjee,VC_Lead681,Naukri,Converted,2025-07-13,2025-07-23,750.0,July,7,12.0
+2025-07-01,Dev Malhotra,Neha Verma,HTNEVE2,Tanya Iyer,TI_Lead682,Referral,Converted,2025-07-06,2025-07-16,800.0,July,7,5.0
+2025-07-01,Aman Verma,Priya Khanna,HTPRKH2,Kunal Joshi,KJ_Lead683,LinkedIn,Converted,2025-07-04,2025-07-14,700.0,July,7,3.0
+2025-02-07,Arpit Khanna,Sneha Kapoor,HTSNKA2,Rohan Pandey,RP_Lead684,Company Website,Converted,2025-07-10,2025-07-20,800.0,February,2,153.0
+2025-07-02,Arpit Khanna,Pooja Nair,HTPONA4,Arjun Yadav,AY_Lead685,LinkedIn,Converted,2025-07-07,2025-07-17,650.0,July,7,5.0
+2025-07-02,Priya Singh,Deepak Yadav,HTDEYA3,Siddharth Das,SD_Lead686,Company Website,Converted,2025-07-17,2025-07-27,500.0,July,7,15.0
+2025-07-02,Priya Singh,Arjun Reddy,HTARRE1,Ritika Desai,RD_Lead687,Consultancy,Converted,2025-07-09,2025-07-19,550.0,July,7,7.0
+2025-07-02,Arpit Khanna,Rahul Mehta,HTRAME1,Ishaan Kapoor,IK_Lead688,LinkedIn,Converted,2025-07-06,2025-07-16,600.0,July,7,4.0
+2025-07-03,Riya Sharma,Karan Malhotra,HTKAMA1,Muskan Khan,MK_Lead689,Walk-in,Converted,2025-07-10,2025-07-20,1000.0,July,7,7.0
+2025-03-07,Priya Singh,Anjali Desai,HTANDE4,Varun Mehta,VM_Lead690,Consultancy,Converted,2025-07-15,2025-07-25,700.0,March,3,130.0
+2025-07-03,Priya Singh,Deepak Yadav,HTDEYA3,Aarav Sharma,AS_Lead691,Referral,Converted,2025-07-16,2025-07-26,700.0,July,7,13.0
+2025-07-03,Priya Singh,Kavya Menon,HTKAME2,Tanya Das,TD_Lead692,LinkedIn,Not Converted,,,,July,7,
+2025-07-04,Aman Verma,Priya Khanna,HTPRKH2,Siddharth Saxena,SS_Lead693,Naukri,Converted,2025-07-09,2025-07-19,650.0,July,7,5.0
+2025-07-04,Riya Sharma,Karan Malhotra,HTKAMA1,Kunal Das,KD_Lead694,Company Website,Converted,2025-07-07,2025-07-17,500.0,July,7,3.0
+2025-07-04,Arpit Khanna,Rahul Mehta,HTRAME1,Kritika Bose,KB_Lead695,LinkedIn,Converted,2025-07-13,2025-07-23,950.0,July,7,9.0
+2025-04-07,Riya Sharma,Aditya Joshi,HTADJO3,Kabir Bose,KB_Lead696,LinkedIn,Converted,2025-07-10,2025-07-20,850.0,April,4,94.0
+2025-07-04,Priya Singh,Deepak Yadav,HTDEYA3,Varun Kapoor,VK_Lead697,Company Website,Converted,2025-07-14,2025-07-24,600.0,July,7,10.0
+2025-07-07,Arpit Khanna,Rahul Mehta,HTRAME1,Neha Singh,NS_Lead698,Consultancy,Not Converted,,,,July,7,
+2025-07-07,Riya Sharma,Aditya Joshi,HTADJO3,Ayush Saxena,AS_Lead699,Referral,Converted,2025-07-14,2025-07-24,1000.0,July,7,7.0
+2025-07-07,Arpit Khanna,Vikas Arora,HTVIAR3,Ritika Nair,RN_Lead700,Naukri,In Progress,,,,July,7,
+2025-07-07,Priya Singh,Anjali Desai,HTANDE4,Ayush Sharma,AS_Lead701,Company Website,Not Converted,,,,July,7,
+2025-08-07,Priya Singh,Arjun Reddy,HTARRE1,Tanvi Singh,TS_Lead702,Walk-in,Not Converted,,,,August,8,
+2025-07-08,Aman Verma,Priya Khanna,HTPRKH2,Kritika Joshi,KJ_Lead703,Referral,Converted,2025-07-15,2025-07-25,1000.0,July,7,7.0
+2025-07-08,Arpit Khanna,Rahul Mehta,HTRAME1,Yash Das,YD_Lead704,Naukri,Converted,2025-07-20,2025-07-30,1000.0,July,7,12.0
+2025-07-08,Priya Singh,Anjali Desai,HTANDE4,Meher Malhotra,MM_Lead705,Naukri,Converted,2025-07-13,2025-07-23,950.0,July,7,5.0
+2025-07-08,Dev Malhotra,Amit Shah,HTAMSH1,Ritika Bose,RB_Lead706,Naukri,Not Converted,,,,July,7,
+2025-07-09,Arpit Khanna,Pooja Nair,HTPONA4,Rohan Patel,RP_Lead707,Company Website,Converted,2025-07-18,2025-07-28,600.0,July,7,9.0
+2025-09-07,Arpit Khanna,Vikas Arora,HTVIAR3,Aarav Saxena,AS_Lead708,Company Website,Converted,2025-07-21,2025-07-31,650.0,September,9,-48.0
+2025-07-09,Riya Sharma,Simran Kaur,HTSIKA2,Neha Saxena,NS_Lead709,Company Website,In Progress,,,,July,7,
+2025-07-09,Dev Malhotra,Neha Verma,HTNEVE2,Meher Jain,MJ_Lead710,Naukri,Converted,2025-07-14,2025-07-24,500.0,July,7,5.0
+2025-07-10,Priya Singh,Kavya Menon,HTKAME2,Aditya Yadav,AY_Lead711,Consultancy,Converted,2025-07-24,2025-08-03,550.0,July,7,14.0
+2025-07-10,Dev Malhotra,Neha Verma,HTNEVE2,Ishaan Saxena,IS_Lead712,Referral,In Progress,,,,July,7,
+2025-07-10,Riya Sharma,Karan Malhotra,HTKAMA1,Rohan Gupta,RG_Lead713,Naukri,Converted,2025-07-16,2025-07-26,650.0,July,7,6.0
+2025-10-07,Dev Malhotra,Amit Shah,HTAMSH1,Meher Nair,MN_Lead714,Naukri,Converted,2025-07-17,2025-07-27,750.0,October,10,-82.0
+2025-07-10,Priya Singh,Anjali Desai,HTANDE4,Sai Tiwari,ST_Lead715,Referral,Converted,2025-07-15,2025-07-25,600.0,July,7,5.0
+2025-07-11,Dev Malhotra,Neha Verma,HTNEVE2,Kunal Desai,KD_Lead716,Company Website,Converted,2025-07-16,2025-07-26,950.0,July,7,5.0
+2025-07-11,Priya Singh,Kavya Menon,HTKAME2,Rahul Khan,RK_Lead717,Walk-in,Not Converted,,,,July,7,
+2025-07-11,Arpit Khanna,Pooja Nair,HTPONA4,Aarav Mehta,AM_Lead718,Referral,Converted,2025-07-26,2025-08-05,700.0,July,7,15.0
+2025-07-11,Priya Singh,Anjali Desai,HTANDE4,Harsh Saxena,HS_Lead719,Consultancy,Converted,2025-07-22,2025-08-01,500.0,July,7,11.0
+2025-07-14,Priya Singh,Arjun Reddy,HTARRE1,Meher Singh,MS_Lead720,Walk-in,Not Converted,,,,July,7,
+2025-07-14,Arpit Khanna,Pooja Nair,HTPONA4,Vihaan Verma,VV_Lead721,Walk-in,Converted,2025-07-23,2025-08-02,700.0,July,7,9.0
+2025-07-14,Riya Sharma,Megha Iyer,HTMEIY4,Tanvi Kapoor,TK_Lead722,LinkedIn,Converted,2025-07-18,2025-07-28,500.0,July,7,4.0
+2025-07-14,Arpit Khanna,Pooja Nair,HTPONA4,Rahul Kapoor,RK_Lead723,Naukri,In Progress,,,,July,7,
+2025-07-15,Riya Sharma,Megha Iyer,HTMEIY4,Vihaan Malhotra,VM_Lead724,Consultancy,Converted,2025-07-25,2025-08-04,600.0,July,7,10.0
+2025-07-15,Dev Malhotra,Neha Verma,HTNEVE2,Ritika Patel,RP_Lead725,Naukri,Not Converted,,,,July,7,
+2025-07-15,Arpit Khanna,Sneha Kapoor,HTSNKA2,Priyanka Mehta,PM_Lead726,Walk-in,Converted,2025-07-23,2025-08-02,600.0,July,7,8.0
+2025-07-15,Arpit Khanna,Vikas Arora,HTVIAR3,Siddharth Patel,SP_Lead727,Referral,Converted,2025-07-18,2025-07-28,800.0,July,7,3.0
+2025-07-15,Riya Sharma,Simran Kaur,HTSIKA2,Ananya Mehta,AM_Lead728,Consultancy,Converted,2025-07-24,2025-08-03,900.0,July,7,9.0
+2025-07-16,Arpit Khanna,Rahul Mehta,HTRAME1,Pooja Khan,PK_Lead729,LinkedIn,Converted,2025-07-27,2025-08-06,800.0,July,7,11.0
+2025-07-16,Arpit Khanna,Pooja Nair,HTPONA4,Manish Reddy,MR_Lead730,LinkedIn,Converted,2025-07-29,2025-08-08,650.0,July,7,13.0
+2025-07-16,Priya Singh,Deepak Yadav,HTDEYA3,Vivaan Bose,VB_Lead731,Consultancy,Converted,2025-07-27,2025-08-06,550.0,July,7,11.0
+2025-07-16,Priya Singh,Anjali Desai,HTANDE4,Aisha Reddy,AR_Lead732,Naukri,Converted,2025-07-27,2025-08-06,950.0,July,7,11.0
+2025-07-17,Riya Sharma,Megha Iyer,HTMEIY4,Neha Nair,NN_Lead733,Walk-in,Converted,2025-07-25,2025-08-04,950.0,July,7,8.0
+2025-07-17,Aman Verma,Nitin Agarwal,HTNIAG3,Ira Nair,IN_Lead734,Consultancy,Converted,2025-07-23,2025-08-02,600.0,July,7,6.0
+2025-07-17,Priya Singh,Kavya Menon,HTKAME2,Aisha Joshi,AJ_Lead735,Naukri,In Progress,,,,July,7,
+2025-07-17,Priya Singh,Kavya Menon,HTKAME2,Priyanka Jain,PJ_Lead736,Company Website,Not Converted,,,,July,7,
+2025-07-17,Riya Sharma,Karan Malhotra,HTKAMA1,Saanvi Gupta,SG_Lead737,Consultancy,Converted,2025-07-23,2025-08-02,750.0,July,7,6.0
+2025-07-18,Arpit Khanna,Rahul Mehta,HTRAME1,Kabir Gupta,KG_Lead738,Referral,Converted,2025-08-02,2025-08-12,650.0,July,7,15.0
+2025-07-18,Riya Sharma,Simran Kaur,HTSIKA2,Aditya Bose,AB_Lead739,Referral,In Progress,,,,July,7,
+2025-07-18,Priya Singh,Deepak Yadav,HTDEYA3,Vihaan Kulkarni,VK_Lead740,Naukri,Converted,2025-07-24,2025-08-03,650.0,July,7,6.0
+2025-07-18,Priya Singh,Arjun Reddy,HTARRE1,Tanya Kapoor,TK_Lead741,Walk-in,Not Converted,,,,July,7,
+2025-07-21,Arpit Khanna,Sneha Kapoor,HTSNKA2,Arjun Arora,AA_Lead742,Consultancy,Converted,2025-07-31,2025-08-10,950.0,July,7,10.0
+2025-07-21,Dev Malhotra,Neha Verma,HTNEVE2,Neha Gupta,NG_Lead743,Company Website,Not Converted,,,,July,7,
+2025-07-21,Arpit Khanna,Vikas Arora,HTVIAR3,Vivaan Mehta,VM_Lead744,Company Website,Converted,2025-07-31,2025-08-10,850.0,July,7,10.0
+2025-07-21,Riya Sharma,Simran Kaur,HTSIKA2,Myra Sharma,MS_Lead745,Consultancy,In Progress,,,,July,7,
+2025-07-21,Riya Sharma,Karan Malhotra,HTKAMA1,Myra Reddy,MR_Lead746,Naukri,Converted,2025-07-27,2025-08-06,700.0,July,7,6.0
+2025-07-22,Arpit Khanna,Pooja Nair,HTPONA4,Mohit Gupta,MG_Lead747,Company Website,Converted,2025-07-28,2025-08-07,800.0,July,7,6.0
+2025-07-22,Dev Malhotra,Neha Verma,HTNEVE2,Kunal Kapoor,KK_Lead748,Referral,Converted,2025-08-06,2025-08-16,500.0,July,7,15.0
+2025-07-22,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Bose,AB_Lead749,Referral,Converted,2025-08-06,2025-08-16,750.0,July,7,15.0
+2025-07-22,Riya Sharma,Aditya Joshi,HTADJO3,Ishaan Nair,IN_Lead750,Company Website,Not Converted,,,,July,7,
+2025-07-23,Arpit Khanna,Rahul Mehta,HTRAME1,Yash Pandey,YP_Lead751,Company Website,Not Converted,,,,July,7,
+2025-07-23,Arpit Khanna,Rahul Mehta,HTRAME1,Kunal Bose,KB_Lead752,Naukri,Converted,2025-08-03,2025-08-13,800.0,July,7,11.0
+2025-07-23,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Chatterjee,AC_Lead753,Company Website,Not Converted,,,,July,7,
+2025-07-23,Priya Singh,Anjali Desai,HTANDE4,Kritika Tiwari,KT_Lead754,LinkedIn,Converted,2025-08-06,2025-08-16,750.0,July,7,14.0
+2025-07-23,Riya Sharma,Karan Malhotra,HTKAMA1,Ananya Sharma,AS_Lead755,Company Website,Converted,2025-07-27,2025-08-06,550.0,July,7,4.0
+2025-07-24,Arpit Khanna,Sneha Kapoor,HTSNKA2,Yash Mehta,YM_Lead756,LinkedIn,Converted,2025-08-03,2025-08-13,850.0,July,7,10.0
+2025-07-24,Riya Sharma,Simran Kaur,HTSIKA2,Yash Tiwari,YT_Lead757,Referral,Not Converted,,,,July,7,
+2025-07-24,Aman Verma,Nitin Agarwal,HTNIAG3,Ira Pandey,IP_Lead758,LinkedIn,Converted,2025-07-31,2025-08-10,1000.0,July,7,7.0
+2025-07-24,Dev Malhotra,Amit Shah,HTAMSH1,Siddharth Tiwari,ST_Lead759,Referral,Converted,2025-08-02,2025-08-12,500.0,July,7,9.0
+2025-07-25,Dev Malhotra,Neha Verma,HTNEVE2,Ira Mehta,IM_Lead760,Company Website,Converted,2025-08-02,2025-08-12,700.0,July,7,8.0
+2025-07-25,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Patel,NP_Lead761,Walk-in,Converted,2025-08-09,2025-08-19,850.0,July,7,15.0
+2025-07-25,Priya Singh,Arjun Reddy,HTARRE1,Ishaan Pandey,IP_Lead762,Naukri,Converted,2025-07-30,2025-08-09,900.0,July,7,5.0
+2025-07-25,Priya Singh,Anjali Desai,HTANDE4,Kabir Mehta,KM_Lead763,LinkedIn,Not Converted,,,,July,7,
+2025-07-25,Arpit Khanna,Sneha Kapoor,HTSNKA2,Mohit Iyer,MI_Lead764,Walk-in,Converted,2025-07-31,2025-08-10,500.0,July,7,6.0
+2025-07-28,Priya Singh,Deepak Yadav,HTDEYA3,Manish Tiwari,MT_Lead765,LinkedIn,Converted,2025-08-02,2025-08-12,600.0,July,7,5.0
+2025-07-28,Arpit Khanna,Pooja Nair,HTPONA4,Rahul Reddy,RR_Lead766,Consultancy,Converted,2025-08-01,2025-08-11,750.0,July,7,4.0
+2025-07-28,Riya Sharma,Aditya Joshi,HTADJO3,Krishna Bose,KB_Lead767,Walk-in,Converted,2025-08-05,2025-08-15,500.0,July,7,8.0
+2025-07-28,Riya Sharma,Simran Kaur,HTSIKA2,Ananya Khan,AK_Lead768,Consultancy,Converted,2025-08-07,2025-08-17,750.0,July,7,10.0
+2025-07-29,Priya Singh,Deepak Yadav,HTDEYA3,Deepak Tiwari,DT_Lead769,Referral,Converted,2025-08-01,2025-08-11,550.0,July,7,3.0
+2025-07-29,Riya Sharma,Megha Iyer,HTMEIY4,Nikhil Desai,ND_Lead770,Naukri,Converted,2025-08-03,2025-08-13,1000.0,July,7,5.0
+2025-07-29,Riya Sharma,Karan Malhotra,HTKAMA1,Navya Verma,NV_Lead771,Company Website,Converted,2025-08-04,2025-08-14,700.0,July,7,6.0
+2025-07-29,Priya Singh,Anjali Desai,HTANDE4,Vivaan Reddy,VR_Lead772,Company Website,Not Converted,,,,July,7,
+2025-07-29,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vivaan Patel,VP_Lead773,Walk-in,Converted,2025-08-13,2025-08-23,950.0,July,7,15.0
+2025-07-30,Arpit Khanna,Rahul Mehta,HTRAME1,Arjun Mehta,AM_Lead774,Company Website,Converted,2025-08-09,2025-08-19,750.0,July,7,10.0
+2025-07-30,Riya Sharma,Aditya Joshi,HTADJO3,Rahul Mehta,RM_Lead775,LinkedIn,Converted,2025-08-08,2025-08-18,650.0,July,7,9.0
+2025-07-30,Priya Singh,Arjun Reddy,HTARRE1,Aditya Gupta,AG_Lead776,Referral,In Progress,,,,July,7,
+2025-07-30,Dev Malhotra,Rohit Bansal,HTROBA3,Sai Malhotra,SM_Lead777,LinkedIn,In Progress,,,,July,7,
+2025-07-31,Riya Sharma,Simran Kaur,HTSIKA2,Rohan Joshi,RJ_Lead778,Company Website,Converted,2025-08-14,2025-08-24,850.0,July,7,14.0
+2025-07-31,Priya Singh,Deepak Yadav,HTDEYA3,Arjun Kulkarni,AK_Lead779,Referral,Converted,2025-08-03,2025-08-13,950.0,July,7,3.0
+2025-07-31,Arpit Khanna,Pooja Nair,HTPONA4,Vihaan Desai,VD_Lead780,Referral,Converted,2025-08-03,2025-08-13,800.0,July,7,3.0
+2025-07-31,Dev Malhotra,Amit Shah,HTAMSH1,Shreya Tiwari,ST_Lead781,LinkedIn,Not Converted,,,,July,7,
+2025-08-01,Priya Singh,Deepak Yadav,HTDEYA3,Ayush Yadav,AY_Lead782,Consultancy,Converted,2025-08-13,2025-08-23,700.0,August,8,12.0
+2025-08-01,Arpit Khanna,Rahul Mehta,HTRAME1,Kunal Verma,KV_Lead783,Naukri,Not Converted,,,,August,8,
+2025-08-01,Riya Sharma,Karan Malhotra,HTKAMA1,Harsh Bose,HB_Lead784,Walk-in,Converted,2025-08-09,2025-08-19,950.0,August,8,8.0
+2025-08-01,Dev Malhotra,Rohit Bansal,HTROBA3,Varun Patel,VP_Lead785,Company Website,Converted,2025-08-04,2025-08-14,800.0,August,8,3.0
+2025-01-08,Aman Verma,Priya Khanna,HTPRKH2,Shreya Nair,SN_Lead786,LinkedIn,Not Converted,,,,January,1,
+2025-08-04,Riya Sharma,Karan Malhotra,HTKAMA1,Kabir Das,KD_Lead787,LinkedIn,Converted,2025-08-18,2025-08-28,600.0,August,8,14.0
+2025-08-04,Riya Sharma,Aditya Joshi,HTADJO3,Shreya Malhotra,SM_Lead788,Naukri,Converted,2025-08-19,2025-08-29,700.0,August,8,15.0
+2025-08-04,Arpit Khanna,Sneha Kapoor,HTSNKA2,Priyanka Kapoor,PK_Lead789,Company Website,In Progress,,,,August,8,
+2025-08-04,Riya Sharma,Megha Iyer,HTMEIY4,Kunal Pandey,KP_Lead790,Naukri,Converted,2025-08-18,2025-08-28,550.0,August,8,14.0
+2025-08-05,Aman Verma,Saurabh Gupta,HTSAGU1,Meher Menon,MM_Lead791,Walk-in,Converted,2025-08-14,2025-08-24,650.0,August,8,9.0
+2025-05-08,Arpit Khanna,Sneha Kapoor,HTSNKA2,Aarav Singh,AS_Lead792,LinkedIn,Converted,2025-08-12,2025-08-22,550.0,May,5,96.0
+2025-08-05,Priya Singh,Anjali Desai,HTANDE4,Sara Jain,SJ_Lead793,Company Website,Converted,2025-08-08,2025-08-18,700.0,August,8,3.0
+2025-08-05,Dev Malhotra,Neha Verma,HTNEVE2,Ira Verma,IV_Lead794,Walk-in,Converted,2025-08-16,2025-08-26,750.0,August,8,11.0
+2025-08-05,Dev Malhotra,Neha Verma,HTNEVE2,Meher Kulkarni,MK_Lead795,Consultancy,Not Converted,,,,August,8,
+2025-08-06,Aman Verma,Priya Khanna,HTPRKH2,Manish Malhotra,MM_Lead796,Walk-in,Not Converted,,,,August,8,
+2025-08-06,Dev Malhotra,Rohit Bansal,HTROBA3,Arjun Chatterjee,AC_Lead797,Naukri,Converted,2025-08-21,2025-08-31,850.0,August,8,15.0
+2025-06-08,Priya Singh,Anjali Desai,HTANDE4,Pooja Reddy,PR_Lead798,Company Website,Converted,2025-08-10,2025-08-20,500.0,June,6,63.0
+2025-08-06,Arpit Khanna,Vikas Arora,HTVIAR3,Harsh Singh,HS_Lead799,Naukri,Converted,2025-08-15,2025-08-25,750.0,August,8,9.0
+2025-08-07,Aman Verma,Saurabh Gupta,HTSAGU1,Riya Nair,RN_Lead800,Walk-in,Converted,2025-08-16,2025-08-26,700.0,August,8,9.0
+2025-08-07,Dev Malhotra,Amit Shah,HTAMSH1,Muskan Joshi,MJ_Lead801,LinkedIn,Not Converted,,,,August,8,
+2025-08-07,Arpit Khanna,Sneha Kapoor,HTSNKA2,Tanya Nair,TN_Lead802,Consultancy,Not Converted,,,,August,8,
+2025-08-07,Arpit Khanna,Pooja Nair,HTPONA4,Ira Desai,ID_Lead803,LinkedIn,Converted,2025-08-22,2025-09-01,500.0,August,8,15.0
+2025-07-08,Dev Malhotra,Amit Shah,HTAMSH1,Deepak Iyer,DI_Lead804,Consultancy,Not Converted,,,,July,7,
+2025-08-08,Aman Verma,Nitin Agarwal,HTNIAG3,Navya Tiwari,NT_Lead805,Consultancy,In Progress,,,,August,8,
+2025-08-08,Arpit Khanna,Sneha Kapoor,HTSNKA2,Ira Arora,IA_Lead806,Company Website,Not Converted,,,,August,8,
+2025-08-08,Arpit Khanna,Pooja Nair,HTPONA4,Shreya Das,SD_Lead807,Consultancy,In Progress,,,,August,8,
+2025-08-08,Priya Singh,Anjali Desai,HTANDE4,Saanvi Menon,SM_Lead808,LinkedIn,Converted,2025-08-16,2025-08-26,650.0,August,8,8.0
+2025-08-11,Aman Verma,Saurabh Gupta,HTSAGU1,Aisha Malhotra,AM_Lead809,Walk-in,In Progress,,,,August,8,
+2025-11-08,Priya Singh,Arjun Reddy,HTARRE1,Priyanka Das,PD_Lead810,Naukri,Converted,2025-08-22,2025-09-01,550.0,November,11,-78.0
+2025-08-11,Priya Singh,Anjali Desai,HTANDE4,Sara Saxena,SS_Lead811,Naukri,Converted,2025-08-20,2025-08-30,700.0,August,8,9.0
+2025-08-11,Aman Verma,Saurabh Gupta,HTSAGU1,Tanvi Verma,TV_Lead812,Naukri,Not Converted,,,,August,8,
+2025-08-11,Priya Singh,Arjun Reddy,HTARRE1,Myra Chatterjee,MC_Lead813,Company Website,In Progress,,,,August,8,
+2025-08-12,Dev Malhotra,Neha Verma,HTNEVE2,Shreya Pandey,SP_Lead814,Walk-in,Converted,2025-08-17,2025-08-27,900.0,August,8,5.0
+2025-08-12,Dev Malhotra,Rohit Bansal,HTROBA3,Navya Bose,NB_Lead815,Consultancy,Converted,2025-08-27,2025-09-06,550.0,August,8,15.0
+2025-12-08,Priya Singh,Anjali Desai,HTANDE4,Ananya Singh,AS_Lead816,Company Website,Not Converted,,,,December,12,
+2025-08-12,Riya Sharma,Aditya Joshi,HTADJO3,Sara Yadav,SY_Lead817,Company Website,Converted,2025-08-24,2025-09-03,750.0,August,8,12.0
+2025-08-13,Dev Malhotra,Neha Verma,HTNEVE2,Priyanka Reddy,PR_Lead818,Company Website,Converted,2025-08-19,2025-08-29,850.0,August,8,6.0
+2025-08-13,Priya Singh,Anjali Desai,HTANDE4,Saanvi Joshi,SJ_Lead819,LinkedIn,Not Converted,,,,August,8,
+2025-08-13,Arpit Khanna,Rahul Mehta,HTRAME1,Muskan Tiwari,MT_Lead820,Naukri,Not Converted,,,,August,8,
+2025-08-13,Arpit Khanna,Rahul Mehta,HTRAME1,Kritika Desai,KD_Lead821,Referral,Not Converted,,,,August,8,
+2025-08-13,Arpit Khanna,Pooja Nair,HTPONA4,Neha Yadav,NY_Lead822,Walk-in,Converted,2025-08-19,2025-08-29,750.0,August,8,6.0
+2025-08-14,Priya Singh,Arjun Reddy,HTARRE1,Sara Menon,SM_Lead823,Walk-in,Converted,2025-08-23,2025-09-02,800.0,August,8,9.0
+2025-08-14,Priya Singh,Anjali Desai,HTANDE4,Ishaan Gupta,IG_Lead824,LinkedIn,Converted,2025-08-22,2025-09-01,850.0,August,8,8.0
+2025-08-14,Riya Sharma,Aditya Joshi,HTADJO3,Siddharth Malhotra,SM_Lead825,Referral,Converted,2025-08-28,2025-09-07,600.0,August,8,14.0
+2025-08-14,Priya Singh,Deepak Yadav,HTDEYA3,Ira Tiwari,IT_Lead826,Company Website,Converted,2025-08-25,2025-09-04,900.0,August,8,11.0
+2025-08-15,Arpit Khanna,Vikas Arora,HTVIAR3,Ayush Kulkarni,AK_Lead827,Consultancy,Converted,2025-08-22,2025-09-01,550.0,August,8,7.0
+2025-08-15,Arpit Khanna,Sneha Kapoor,HTSNKA2,Varun Sharma,VS_Lead828,LinkedIn,Converted,2025-08-19,2025-08-29,650.0,August,8,4.0
+2025-08-15,Arpit Khanna,Sneha Kapoor,HTSNKA2,Mohit Yadav,MY_Lead829,Walk-in,Converted,2025-08-29,2025-09-08,900.0,August,8,14.0
+2025-08-15,Priya Singh,Anjali Desai,HTANDE4,Tanvi Tiwari,TT_Lead830,Company Website,Converted,2025-08-18,2025-08-28,750.0,August,8,3.0
+2025-08-15,Aman Verma,Nitin Agarwal,HTNIAG3,Priyanka Verma,PV_Lead831,Company Website,Converted,2025-08-30,2025-09-09,650.0,August,8,15.0
+2025-08-18,Dev Malhotra,Neha Verma,HTNEVE2,Muskan Das,MD_Lead832,Walk-in,In Progress,,,,August,8,
+2025-08-18,Priya Singh,Kavya Menon,HTKAME2,Mohit Menon,MM_Lead833,Consultancy,In Progress,,,,August,8,
+2025-08-18,Riya Sharma,Karan Malhotra,HTKAMA1,Rahul Saxena,RS_Lead834,Referral,Not Converted,,,,August,8,
+2025-08-18,Dev Malhotra,Amit Shah,HTAMSH1,Diya Iyer,DI_Lead835,Consultancy,Converted,2025-08-23,2025-09-02,1000.0,August,8,5.0
+2025-08-19,Dev Malhotra,Neha Verma,HTNEVE2,Kunal Saxena,KS_Lead836,Referral,Converted,2025-08-23,2025-09-02,500.0,August,8,4.0
+2025-08-19,Riya Sharma,Karan Malhotra,HTKAMA1,Yash Reddy,YR_Lead837,Company Website,Converted,2025-08-26,2025-09-05,500.0,August,8,7.0
+2025-08-19,Arpit Khanna,Pooja Nair,HTPONA4,Sai Pandey,SP_Lead838,LinkedIn,Converted,2025-08-30,2025-09-09,550.0,August,8,11.0
+2025-08-19,Priya Singh,Anjali Desai,HTANDE4,Saanvi Reddy,SR_Lead839,LinkedIn,Converted,2025-08-23,2025-09-02,550.0,August,8,4.0
+2025-08-19,Priya Singh,Deepak Yadav,HTDEYA3,Krishna Khan,KK_Lead840,Referral,Converted,2025-08-25,2025-09-04,850.0,August,8,6.0
+2025-08-20,Arpit Khanna,Sneha Kapoor,HTSNKA2,Shreya Yadav,SY_Lead841,Consultancy,Converted,2025-09-03,2025-09-13,700.0,August,8,14.0
+2025-08-20,Riya Sharma,Karan Malhotra,HTKAMA1,Diya Jain,DJ_Lead842,Company Website,Not Converted,,,,August,8,
+2025-08-20,Arpit Khanna,Rahul Mehta,HTRAME1,Harsh Yadav,HY_Lead843,Naukri,In Progress,,,,August,8,
+2025-08-20,Priya Singh,Anjali Desai,HTANDE4,Ira Das,ID_Lead844,Referral,Converted,2025-08-25,2025-09-04,700.0,August,8,5.0
+2025-08-21,Riya Sharma,Megha Iyer,HTMEIY4,Tanya Malhotra,TM_Lead845,Consultancy,Converted,2025-09-03,2025-09-13,950.0,August,8,13.0
+2025-08-21,Dev Malhotra,Amit Shah,HTAMSH1,Myra Malhotra,MM_Lead846,Consultancy,In Progress,,,,August,8,
+2025-08-21,Arpit Khanna,Pooja Nair,HTPONA4,Myra Yadav,MY_Lead847,LinkedIn,Converted,2025-08-30,2025-09-09,850.0,August,8,9.0
+2025-08-21,Dev Malhotra,Rohit Bansal,HTROBA3,Sara Gupta,SG_Lead848,Company Website,Converted,2025-08-26,2025-09-05,800.0,August,8,5.0
+2025-08-22,Priya Singh,Anjali Desai,HTANDE4,Harsh Chatterjee,HC_Lead849,Walk-in,Converted,2025-08-27,2025-09-06,850.0,August,8,5.0
+2025-08-22,Riya Sharma,Karan Malhotra,HTKAMA1,Meher Tiwari,MT_Lead850,LinkedIn,Converted,2025-08-30,2025-09-09,700.0,August,8,8.0
+2025-08-22,Arpit Khanna,Pooja Nair,HTPONA4,Sara Nair,SN_Lead851,Referral,Converted,2025-09-04,2025-09-14,1000.0,August,8,13.0
+2025-08-22,Priya Singh,Kavya Menon,HTKAME2,Varun Menon,VM_Lead852,Walk-in,Converted,2025-09-06,2025-09-16,750.0,August,8,15.0
+2025-08-22,Arpit Khanna,Sneha Kapoor,HTSNKA2,Tanvi Nair,TN_Lead853,Company Website,Not Converted,,,,August,8,
+2025-08-25,Arpit Khanna,Rahul Mehta,HTRAME1,Sai Kulkarni,SK_Lead854,Company Website,Converted,2025-09-03,2025-09-13,700.0,August,8,9.0
+2025-08-25,Aman Verma,Saurabh Gupta,HTSAGU1,Yash Iyer,YI_Lead855,Naukri,Converted,2025-09-06,2025-09-16,1000.0,August,8,12.0
+2025-08-25,Aman Verma,Saurabh Gupta,HTSAGU1,Muskan Reddy,MR_Lead856,Company Website,Converted,2025-09-09,2025-09-19,750.0,August,8,15.0
+2025-08-25,Priya Singh,Anjali Desai,HTANDE4,Harsh Nair,HN_Lead857,Referral,Not Converted,,,,August,8,
+2025-08-26,Priya Singh,Anjali Desai,HTANDE4,Saanvi Iyer,SI_Lead858,Walk-in,Not Converted,,,,August,8,
+2025-08-26,Priya Singh,Anjali Desai,HTANDE4,Manish Yadav,MY_Lead859,Naukri,Converted,2025-08-29,2025-09-08,500.0,August,8,3.0
+2025-08-26,Priya Singh,Deepak Yadav,HTDEYA3,Riya Malhotra,RM_Lead860,Walk-in,Converted,2025-08-30,2025-09-09,750.0,August,8,4.0
+2025-08-26,Priya Singh,Deepak Yadav,HTDEYA3,Harsh Reddy,HR_Lead861,LinkedIn,Converted,2025-09-08,2025-09-18,600.0,August,8,13.0
+2025-08-26,Dev Malhotra,Amit Shah,HTAMSH1,Yash Kulkarni,YK_Lead862,LinkedIn,Converted,2025-09-01,2025-09-11,650.0,August,8,6.0
+2025-08-27,Dev Malhotra,Amit Shah,HTAMSH1,Harsh Tiwari,HT_Lead863,Company Website,Converted,2025-08-30,2025-09-09,600.0,August,8,3.0
+2025-08-27,Dev Malhotra,Amit Shah,HTAMSH1,Krishna Patel,KP_Lead864,Walk-in,Converted,2025-08-31,2025-09-10,850.0,August,8,4.0
+2025-08-27,Arpit Khanna,Vikas Arora,HTVIAR3,Muskan Mehta,MM_Lead865,Naukri,Not Converted,,,,August,8,
+2025-08-27,Arpit Khanna,Vikas Arora,HTVIAR3,Diya Saxena,DS_Lead866,Company Website,Converted,2025-09-07,2025-09-17,700.0,August,8,11.0
+2025-08-28,Aman Verma,Nitin Agarwal,HTNIAG3,Nikhil Kapoor,NK_Lead867,Referral,Converted,2025-09-02,2025-09-12,600.0,August,8,5.0
+2025-08-28,Priya Singh,Kavya Menon,HTKAME2,Neha Arora,NA_Lead868,Walk-in,Converted,2025-09-11,2025-09-21,550.0,August,8,14.0
+2025-08-28,Priya Singh,Arjun Reddy,HTARRE1,Deepak Yadav,DY_Lead869,Company Website,Converted,2025-09-03,2025-09-13,800.0,August,8,6.0
+2025-08-28,Riya Sharma,Karan Malhotra,HTKAMA1,Neha Reddy,NR_Lead870,Company Website,In Progress,,,,August,8,
+2025-08-28,Priya Singh,Arjun Reddy,HTARRE1,Deepak Saxena,DS_Lead871,Consultancy,Converted,2025-09-08,2025-09-18,500.0,August,8,11.0
+2025-08-29,Riya Sharma,Megha Iyer,HTMEIY4,Tanvi Pandey,TP_Lead872,Naukri,Converted,2025-09-04,2025-09-14,800.0,August,8,6.0
+2025-08-29,Dev Malhotra,Neha Verma,HTNEVE2,Vihaan Tiwari,VT_Lead873,Consultancy,Not Converted,,,,August,8,
+2025-08-29,Arpit Khanna,Sneha Kapoor,HTSNKA2,Arjun Malhotra,AM_Lead874,LinkedIn,Converted,2025-09-06,2025-09-16,700.0,August,8,8.0
+2025-08-29,Dev Malhotra,Amit Shah,HTAMSH1,Arjun Reddy,AR_Lead875,Walk-in,Converted,2025-09-08,2025-09-18,700.0,August,8,10.0
+2025-01-09,Priya Singh,Kavya Menon,HTKAME2,Manish Jain,MJ_Lead876,LinkedIn,Converted,2025-09-04,2025-09-14,750.0,January,1,238.0
+2025-09-01,Arpit Khanna,Pooja Nair,HTPONA4,Aditya Tiwari,AT_Lead877,Consultancy,Not Converted,,,,September,9,
+2025-09-01,Arpit Khanna,Rahul Mehta,HTRAME1,Sai Verma,SV_Lead878,Naukri,Not Converted,,,,September,9,
+2025-09-01,Arpit Khanna,Sneha Kapoor,HTSNKA2,Aarav Das,AD_Lead879,Company Website,Not Converted,,,,September,9,
+2025-09-01,Riya Sharma,Karan Malhotra,HTKAMA1,Tanya Reddy,TR_Lead880,Referral,Converted,2025-09-04,2025-09-14,750.0,September,9,3.0
+2025-09-02,Aman Verma,Saurabh Gupta,HTSAGU1,Ritika Reddy,RR_Lead881,Naukri,Converted,2025-09-06,2025-09-16,950.0,September,9,4.0
+2025-02-09,Dev Malhotra,Amit Shah,HTAMSH1,Riya Saxena,RS_Lead882,Naukri,Converted,2025-09-11,2025-09-21,500.0,February,2,214.0
+2025-09-02,Arpit Khanna,Pooja Nair,HTPONA4,Aditya Patel,AP_Lead883,Consultancy,Converted,2025-09-12,2025-09-22,1000.0,September,9,10.0
+2025-09-02,Priya Singh,Kavya Menon,HTKAME2,Ananya Kulkarni,AK_Lead884,Company Website,Converted,2025-09-17,2025-09-27,850.0,September,9,15.0
+2025-09-03,Priya Singh,Anjali Desai,HTANDE4,Deepak Joshi,DJ_Lead885,Consultancy,Converted,2025-09-14,2025-09-24,550.0,September,9,11.0
+2025-09-03,Aman Verma,Priya Khanna,HTPRKH2,Tanvi Saxena,TS_Lead886,LinkedIn,In Progress,,,,September,9,
+2025-09-03,Arpit Khanna,Rahul Mehta,HTRAME1,Krishna Reddy,KR_Lead887,Referral,Not Converted,,,,September,9,
+2025-03-09,Riya Sharma,Karan Malhotra,HTKAMA1,Arjun Das,AD_Lead888,Referral,Converted,2025-09-13,2025-09-23,1000.0,March,3,188.0
+2025-09-03,Priya Singh,Deepak Yadav,HTDEYA3,Aarav Tiwari,AT_Lead889,Referral,Converted,2025-09-13,2025-09-23,600.0,September,9,10.0
+2025-09-04,Priya Singh,Anjali Desai,HTANDE4,Yash Sharma,YS_Lead890,LinkedIn,Converted,2025-09-19,2025-09-29,650.0,September,9,15.0
+2025-09-04,Aman Verma,Saurabh Gupta,HTSAGU1,Kabir Nair,KN_Lead891,Walk-in,Converted,2025-09-07,2025-09-17,550.0,September,9,3.0
+2025-09-04,Aman Verma,Priya Khanna,HTPRKH2,Kabir Singh,KS_Lead892,Referral,In Progress,,,,September,9,
+2025-09-04,Riya Sharma,Karan Malhotra,HTKAMA1,Vihaan Gupta,VG_Lead893,LinkedIn,In Progress,,,,September,9,
+2025-05-09,Priya Singh,Anjali Desai,HTANDE4,Meher Bose,MB_Lead894,LinkedIn,Converted,2025-09-11,2025-09-21,850.0,May,5,125.0
+2025-09-05,Riya Sharma,Karan Malhotra,HTKAMA1,Manish Kapoor,MK_Lead895,Naukri,Converted,2025-09-15,2025-09-25,600.0,September,9,10.0
+2025-09-05,Riya Sharma,Karan Malhotra,HTKAMA1,Kunal Khan,KK_Lead896,Referral,Converted,2025-09-15,2025-09-25,850.0,September,9,10.0
+2025-09-05,Arpit Khanna,Rahul Mehta,HTRAME1,Aarav Bose,AB_Lead897,Naukri,Converted,2025-09-14,2025-09-24,950.0,September,9,9.0
+2025-09-05,Priya Singh,Anjali Desai,HTANDE4,Rohan Saxena,RS_Lead898,Referral,In Progress,,,,September,9,
+2025-09-08,Priya Singh,Anjali Desai,HTANDE4,Vivaan Kulkarni,VK_Lead899,LinkedIn,Converted,2025-09-18,2025-09-28,550.0,September,9,10.0
+2025-08-09,Priya Singh,Anjali Desai,HTANDE4,Rahul Pandey,RP_Lead900,LinkedIn,Converted,2025-09-17,2025-09-27,550.0,August,8,39.0
+2025-09-08,Dev Malhotra,Amit Shah,HTAMSH1,Rohan Mehta,RM_Lead901,Company Website,Converted,2025-09-21,2025-10-01,900.0,September,9,13.0
+2025-09-08,Aman Verma,Priya Khanna,HTPRKH2,Meher Yadav,MY_Lead902,Consultancy,In Progress,,,,September,9,
+2025-09-09,Priya Singh,Anjali Desai,HTANDE4,Siddharth Iyer,SI_Lead903,Consultancy,Converted,2025-09-19,2025-09-29,850.0,September,9,10.0
+2025-09-09,Priya Singh,Anjali Desai,HTANDE4,Manish Iyer,MI_Lead904,LinkedIn,Converted,2025-09-21,2025-10-01,750.0,September,9,12.0
+2025-09-09,Riya Sharma,Simran Kaur,HTSIKA2,Muskan Pandey,MP_Lead905,Referral,In Progress,,,,September,9,
+2025-09-09,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Kapoor,AK_Lead906,Walk-in,Converted,2025-09-12,2025-09-22,700.0,September,9,3.0
+2025-09-09,Priya Singh,Arjun Reddy,HTARRE1,Yash Desai,YD_Lead907,Walk-in,Converted,2025-09-19,2025-09-29,850.0,September,9,10.0
+2025-09-10,Arpit Khanna,Pooja Nair,HTPONA4,Ananya Jain,AJ_Lead908,Consultancy,Converted,2025-09-16,2025-09-26,900.0,September,9,6.0
+2025-09-10,Dev Malhotra,Amit Shah,HTAMSH1,Myra Mehta,MM_Lead909,Naukri,Not Converted,,,,September,9,
+2025-09-10,Riya Sharma,Aditya Joshi,HTADJO3,Diya Bose,DB_Lead910,LinkedIn,Converted,2025-09-24,2025-10-04,500.0,September,9,14.0
+2025-09-10,Aman Verma,Saurabh Gupta,HTSAGU1,Kritika Patel,KP_Lead911,Referral,Not Converted,,,,September,9,
+2025-11-09,Priya Singh,Anjali Desai,HTANDE4,Harsh Patel,HP_Lead912,Company Website,Converted,2025-09-16,2025-09-26,950.0,November,11,-54.0
+2025-09-11,Priya Singh,Deepak Yadav,HTDEYA3,Navya Patel,NP_Lead913,Referral,Converted,2025-09-19,2025-09-29,550.0,September,9,8.0
+2025-09-11,Arpit Khanna,Pooja Nair,HTPONA4,Varun Iyer,VI_Lead914,Walk-in,Converted,2025-09-23,2025-10-03,900.0,September,9,12.0
+2025-09-11,Priya Singh,Anjali Desai,HTANDE4,Krishna Nair,KN_Lead915,LinkedIn,Converted,2025-09-16,2025-09-26,850.0,September,9,5.0
+2025-09-12,Arpit Khanna,Rahul Mehta,HTRAME1,Sai Reddy,SR_Lead916,Walk-in,Converted,2025-09-25,2025-10-05,1000.0,September,9,13.0
+2025-09-12,Priya Singh,Arjun Reddy,HTARRE1,Aditya Singh,AS_Lead917,Referral,Converted,2025-09-16,2025-09-26,500.0,September,9,4.0
+2025-12-09,Priya Singh,Deepak Yadav,HTDEYA3,Diya Joshi,DJ_Lead918,Referral,Not Converted,,,,December,12,
+2025-09-12,Dev Malhotra,Neha Verma,HTNEVE2,Shreya Singh,SS_Lead919,Walk-in,Converted,2025-09-26,2025-10-06,850.0,September,9,14.0
+2025-09-12,Aman Verma,Priya Khanna,HTPRKH2,Sai Patel,SP_Lead920,Consultancy,In Progress,,,,September,9,
+2025-09-15,Dev Malhotra,Neha Verma,HTNEVE2,Ishaan Tiwari,IT_Lead921,Company Website,Converted,2025-09-19,2025-09-29,500.0,September,9,4.0
+2025-09-15,Arpit Khanna,Pooja Nair,HTPONA4,Deepak Mehta,DM_Lead922,LinkedIn,Converted,2025-09-18,2025-09-28,700.0,September,9,3.0
+2025-09-15,Riya Sharma,Karan Malhotra,HTKAMA1,Ira Gupta,IG_Lead923,Walk-in,Converted,2025-09-18,2025-09-28,750.0,September,9,3.0
+2025-09-15,Dev Malhotra,Neha Verma,HTNEVE2,Navya Khan,NK_Lead924,Walk-in,Converted,2025-09-22,2025-10-02,1000.0,September,9,7.0
+2025-09-16,Priya Singh,Arjun Reddy,HTARRE1,Muskan Saxena,MS_Lead925,Consultancy,Converted,2025-09-22,2025-10-02,950.0,September,9,6.0
+2025-09-16,Dev Malhotra,Amit Shah,HTAMSH1,Pooja Nair,PN_Lead926,Consultancy,Converted,2025-09-20,2025-09-30,950.0,September,9,4.0
+2025-09-16,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vivaan Gupta,VG_Lead927,Walk-in,Converted,2025-09-28,2025-10-08,500.0,September,9,12.0
+2025-09-16,Priya Singh,Kavya Menon,HTKAME2,Meher Mehta,MM_Lead928,Company Website,Not Converted,,,,September,9,
+2025-09-16,Dev Malhotra,Amit Shah,HTAMSH1,Tanvi Kulkarni,TK_Lead929,Naukri,Not Converted,,,,September,9,
+2025-09-17,Riya Sharma,Karan Malhotra,HTKAMA1,Myra Bose,MB_Lead930,LinkedIn,Converted,2025-09-30,2025-10-10,500.0,September,9,13.0
+2025-09-17,Riya Sharma,Megha Iyer,HTMEIY4,Rahul Iyer,RI_Lead931,Walk-in,Not Converted,,,,September,9,
+2025-09-17,Riya Sharma,Simran Kaur,HTSIKA2,Myra Jain,MJ_Lead932,LinkedIn,Not Converted,,,,September,9,
+2025-09-17,Arpit Khanna,Rahul Mehta,HTRAME1,Sara Pandey,SP_Lead933,Referral,Converted,2025-09-30,2025-10-10,900.0,September,9,13.0
+2025-09-18,Priya Singh,Arjun Reddy,HTARRE1,Kabir Yadav,KY_Lead934,Company Website,Not Converted,,,,September,9,
+2025-09-18,Riya Sharma,Karan Malhotra,HTKAMA1,Kunal Iyer,KI_Lead935,Walk-in,Converted,2025-09-28,2025-10-08,600.0,September,9,10.0
+2025-09-18,Dev Malhotra,Amit Shah,HTAMSH1,Krishna Saxena,KS_Lead936,Walk-in,Converted,2025-09-23,2025-10-03,650.0,September,9,5.0
+2025-09-18,Riya Sharma,Aditya Joshi,HTADJO3,Arjun Verma,AV_Lead937,Naukri,Converted,2025-10-03,2025-10-13,550.0,September,9,15.0
+2025-09-18,Dev Malhotra,Amit Shah,HTAMSH1,Varun Jain,VJ_Lead938,Naukri,Not Converted,,,,September,9,
+2025-09-19,Priya Singh,Kavya Menon,HTKAME2,Navya Arora,NA_Lead939,Walk-in,Converted,2025-10-01,2025-10-11,800.0,September,9,12.0
+2025-09-19,Arpit Khanna,Pooja Nair,HTPONA4,Kritika Arora,KA_Lead940,Company Website,In Progress,,,,September,9,
+2025-09-19,Aman Verma,Nitin Agarwal,HTNIAG3,Riya Das,RD_Lead941,Company Website,Converted,2025-09-29,2025-10-09,1000.0,September,9,10.0
+2025-09-19,Dev Malhotra,Amit Shah,HTAMSH1,Muskan Kapoor,MK_Lead942,Company Website,Converted,2025-09-28,2025-10-08,900.0,September,9,9.0
+2025-09-22,Arpit Khanna,Pooja Nair,HTPONA4,Tanvi Menon,TM_Lead943,Consultancy,Converted,2025-09-29,2025-10-09,650.0,September,9,7.0
+2025-09-22,Arpit Khanna,Rahul Mehta,HTRAME1,Riya Sharma,RS_Lead944,LinkedIn,In Progress,,,,September,9,
+2025-09-22,Dev Malhotra,Amit Shah,HTAMSH1,Ritika Saxena,RS_Lead945,Naukri,Converted,2025-09-29,2025-10-09,800.0,September,9,7.0
+2025-09-22,Priya Singh,Deepak Yadav,HTDEYA3,Harsh Iyer,HI_Lead946,Company Website,Converted,2025-10-03,2025-10-13,700.0,September,9,11.0
+2025-09-22,Priya Singh,Anjali Desai,HTANDE4,Rahul Tiwari,RT_Lead947,Naukri,Converted,2025-09-26,2025-10-06,700.0,September,9,4.0
+2025-09-23,Priya Singh,Anjali Desai,HTANDE4,Riya Yadav,RY_Lead948,Consultancy,Converted,2025-09-26,2025-10-06,700.0,September,9,3.0
+2025-09-23,Arpit Khanna,Rahul Mehta,HTRAME1,Rohan Bose,RB_Lead949,Referral,Converted,2025-09-30,2025-10-10,600.0,September,9,7.0
+2025-09-23,Priya Singh,Arjun Reddy,HTARRE1,Siddharth Bose,SB_Lead950,Consultancy,Converted,2025-09-27,2025-10-07,550.0,September,9,4.0
+2025-09-23,Riya Sharma,Karan Malhotra,HTKAMA1,Ishaan Khan,IK_Lead951,Company Website,Converted,2025-09-30,2025-10-10,600.0,September,9,7.0
+2025-09-24,Priya Singh,Kavya Menon,HTKAME2,Tanvi Desai,TD_Lead952,LinkedIn,Converted,2025-10-03,2025-10-13,700.0,September,9,9.0
+2025-09-24,Riya Sharma,Karan Malhotra,HTKAMA1,Aisha Chatterjee,AC_Lead953,Company Website,Converted,2025-10-08,2025-10-18,900.0,September,9,14.0
+2025-09-24,Dev Malhotra,Amit Shah,HTAMSH1,Saanvi Mehta,SM_Lead954,Naukri,Converted,2025-09-28,2025-10-08,800.0,September,9,4.0
+2025-09-24,Priya Singh,Anjali Desai,HTANDE4,Siddharth Gupta,SG_Lead955,Naukri,Converted,2025-10-03,2025-10-13,950.0,September,9,9.0
+2025-09-24,Priya Singh,Anjali Desai,HTANDE4,Kunal Tiwari,KT_Lead956,LinkedIn,Converted,2025-09-29,2025-10-09,650.0,September,9,5.0
+2025-09-25,Riya Sharma,Aditya Joshi,HTADJO3,Diya Chatterjee,DC_Lead957,Referral,Converted,2025-10-08,2025-10-18,800.0,September,9,13.0
+2025-09-25,Dev Malhotra,Neha Verma,HTNEVE2,Rohan Khan,RK_Lead958,Consultancy,Converted,2025-10-10,2025-10-20,1000.0,September,9,15.0
+2025-09-25,Priya Singh,Arjun Reddy,HTARRE1,Riya Mehta,RM_Lead959,Walk-in,Converted,2025-10-08,2025-10-18,1000.0,September,9,13.0
+2025-09-25,Riya Sharma,Megha Iyer,HTMEIY4,Pooja Singh,PS_Lead960,Company Website,In Progress,,,,September,9,
+2025-09-26,Priya Singh,Anjali Desai,HTANDE4,Saanvi Verma,SV_Lead961,Referral,Converted,2025-09-30,2025-10-10,500.0,September,9,4.0
+2025-09-26,Arpit Khanna,Vikas Arora,HTVIAR3,Siddharth Menon,SM_Lead962,LinkedIn,In Progress,,,,September,9,
+2025-09-26,Arpit Khanna,Pooja Nair,HTPONA4,Rahul Bose,RB_Lead963,Consultancy,Not Converted,,,,September,9,
+2025-09-26,Riya Sharma,Aditya Joshi,HTADJO3,Neha Patel,NP_Lead964,Naukri,Not Converted,,,,September,9,
+2025-09-26,Riya Sharma,Simran Kaur,HTSIKA2,Deepak Pandey,DP_Lead965,Naukri,Not Converted,,,,September,9,
+2025-09-29,Arpit Khanna,Pooja Nair,HTPONA4,Tanvi Mehta,TM_Lead966,LinkedIn,Not Converted,,,,September,9,
+2025-09-29,Priya Singh,Anjali Desai,HTANDE4,Nikhil Joshi,NJ_Lead967,Walk-in,Converted,2025-10-08,2025-10-18,500.0,September,9,9.0
+2025-09-29,Priya Singh,Anjali Desai,HTANDE4,Manish Kulkarni,MK_Lead968,Naukri,Converted,2025-10-09,2025-10-19,550.0,September,9,10.0
+2025-09-29,Arpit Khanna,Vikas Arora,HTVIAR3,Ishaan Singh,IS_Lead969,Referral,Converted,2025-10-02,2025-10-12,1000.0,September,9,3.0
+2025-09-30,Arpit Khanna,Vikas Arora,HTVIAR3,Ritika Iyer,RI_Lead970,Consultancy,Converted,2025-10-12,2025-10-22,1000.0,September,9,12.0
+2025-09-30,Priya Singh,Deepak Yadav,HTDEYA3,Yash Kapoor,YK_Lead971,Naukri,Converted,2025-10-10,2025-10-20,850.0,September,9,10.0
+2025-09-30,Dev Malhotra,Amit Shah,HTAMSH1,Shreya Chatterjee,SC_Lead972,Referral,Not Converted,,,,September,9,
+2025-09-30,Arpit Khanna,Pooja Nair,HTPONA4,Varun Bose,VB_Lead973,Walk-in,Not Converted,,,,September,9,
+2025-09-30,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Singh,NS_Lead974,LinkedIn,Converted,2025-10-03,2025-10-13,900.0,September,9,3.0
+2025-10-01,Arpit Khanna,Vikas Arora,HTVIAR3,Muskan Singh,MS_Lead975,LinkedIn,Not Converted,,,,October,10,
+2025-10-01,Priya Singh,Anjali Desai,HTANDE4,Ritika Menon,RM_Lead976,Consultancy,Not Converted,,,,October,10,
+2025-10-01,Riya Sharma,Karan Malhotra,HTKAMA1,Navya Reddy,NR_Lead977,LinkedIn,Converted,2025-10-04,2025-10-14,800.0,October,10,3.0
+2025-01-10,Dev Malhotra,Neha Verma,HTNEVE2,Ananya Saxena,AS_Lead978,Referral,Converted,2025-10-08,2025-10-18,800.0,January,1,271.0
+2025-10-02,Priya Singh,Anjali Desai,HTANDE4,Sara Tiwari,ST_Lead979,Company Website,In Progress,,,,October,10,
+2025-10-02,Arpit Khanna,Pooja Nair,HTPONA4,Varun Khan,VK_Lead980,Referral,Converted,2025-10-07,2025-10-17,1000.0,October,10,5.0
+2025-10-02,Priya Singh,Anjali Desai,HTANDE4,Ira Singh,IS_Lead981,LinkedIn,Converted,2025-10-07,2025-10-17,750.0,October,10,5.0
+2025-10-02,Dev Malhotra,Neha Verma,HTNEVE2,Myra Das,MD_Lead982,Naukri,Converted,2025-10-10,2025-10-20,950.0,October,10,8.0
+2025-10-03,Priya Singh,Anjali Desai,HTANDE4,Neha Mehta,NM_Lead983,Walk-in,In Progress,,,,October,10,
+2025-03-10,Aman Verma,Nitin Agarwal,HTNIAG3,Siddharth Kulkarni,SK_Lead984,Naukri,Converted,2025-10-08,2025-10-18,800.0,March,3,212.0
+2025-10-03,Priya Singh,Anjali Desai,HTANDE4,Ishaan Sharma,IS_Lead985,Referral,Converted,2025-10-15,2025-10-25,850.0,October,10,12.0
+2025-10-03,Arpit Khanna,Sneha Kapoor,HTSNKA2,Arjun Nair,AN_Lead986,Referral,Not Converted,,,,October,10,
+2025-10-03,Aman Verma,Nitin Agarwal,HTNIAG3,Myra Iyer,MI_Lead987,Consultancy,Not Converted,,,,October,10,
+2025-10-06,Riya Sharma,Karan Malhotra,HTKAMA1,Kritika Kapoor,KK_Lead988,Naukri,Converted,2025-10-17,2025-10-27,550.0,October,10,11.0
+2025-10-06,Priya Singh,Anjali Desai,HTANDE4,Vihaan Jain,VJ_Lead989,Naukri,In Progress,,,,October,10,
+2025-06-10,Riya Sharma,Karan Malhotra,HTKAMA1,Priyanka Yadav,PY_Lead990,Company Website,Converted,2025-10-13,2025-10-23,1000.0,June,6,125.0
+2025-10-06,Priya Singh,Kavya Menon,HTKAME2,Tanvi Khan,TK_Lead991,Referral,Converted,2025-10-13,2025-10-23,600.0,October,10,7.0
+2025-10-07,Priya Singh,Anjali Desai,HTANDE4,Manish Verma,MV_Lead992,Referral,Converted,2025-10-16,2025-10-26,800.0,October,10,9.0
+2025-10-07,Dev Malhotra,Amit Shah,HTAMSH1,Aarav Verma,AV_Lead993,Consultancy,In Progress,,,,October,10,
+2025-10-07,Riya Sharma,Karan Malhotra,HTKAMA1,Vihaan Menon,VM_Lead994,Consultancy,Converted,2025-10-14,2025-10-24,1000.0,October,10,7.0
+2025-10-07,Arpit Khanna,Rahul Mehta,HTRAME1,Priyanka Joshi,PJ_Lead995,Company Website,Converted,2025-10-19,2025-10-29,650.0,October,10,12.0
+2025-07-10,Aman Verma,Saurabh Gupta,HTSAGU1,Priyanka Singh,PS_Lead996,Company Website,In Progress,,,,July,7,
+2025-10-08,Riya Sharma,Karan Malhotra,HTKAMA1,Krishna Malhotra,KM_Lead997,Naukri,Converted,2025-10-18,2025-10-28,750.0,October,10,10.0
+2025-10-08,Aman Verma,Priya Khanna,HTPRKH2,Meher Das,MD_Lead998,Consultancy,Not Converted,,,,October,10,
+2025-10-08,Dev Malhotra,Neha Verma,HTNEVE2,Vivaan Malhotra,VM_Lead999,Consultancy,Converted,2025-10-20,2025-10-30,1000.0,October,10,12.0
+2025-10-08,Dev Malhotra,Neha Verma,HTNEVE2,Vivaan Khan,VK_Lead1000,Naukri,Not Converted,,,,October,10,
+2025-10-09,Dev Malhotra,Amit Shah,HTAMSH1,Shreya Menon,SM_Lead1001,Referral,In Progress,,,,October,10,
+2025-09-10,Dev Malhotra,Neha Verma,HTNEVE2,Harsh Sharma,HS_Lead1002,Company Website,Converted,2025-10-19,2025-10-29,900.0,September,9,39.0
+2025-10-09,Priya Singh,Anjali Desai,HTANDE4,Ananya Menon,AM_Lead1003,LinkedIn,Converted,2025-10-18,2025-10-28,500.0,October,10,9.0
+2025-10-09,Priya Singh,Anjali Desai,HTANDE4,Sai Jain,SJ_Lead1004,Naukri,Converted,2025-10-13,2025-10-23,950.0,October,10,4.0
+2025-10-09,Priya Singh,Anjali Desai,HTANDE4,Ishaan Jain,IJ_Lead1005,LinkedIn,Not Converted,,,,October,10,
+2025-10-10,Riya Sharma,Karan Malhotra,HTKAMA1,Manish Sharma,MS_Lead1006,Naukri,Converted,2025-10-24,2025-11-03,750.0,October,10,14.0
+2025-10-10,Priya Singh,Anjali Desai,HTANDE4,Diya Gupta,DG_Lead1007,LinkedIn,Converted,2025-10-22,2025-11-01,550.0,October,10,12.0
+2025-10-10,Dev Malhotra,Neha Verma,HTNEVE2,Kunal Reddy,KR_Lead1008,Naukri,Not Converted,,,,October,10,
+2025-10-10,Arpit Khanna,Pooja Nair,HTPONA4,Pooja Yadav,PY_Lead1009,Referral,Converted,2025-10-21,2025-10-31,1000.0,October,10,11.0
+2025-10-13,Priya Singh,Anjali Desai,HTANDE4,Vihaan Yadav,VY_Lead1010,Walk-in,Not Converted,,,,October,10,
+2025-10-13,Priya Singh,Anjali Desai,HTANDE4,Deepak Singh,DS_Lead1011,Consultancy,In Progress,,,,October,10,
+2025-10-13,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Gupta,KG_Lead1012,Walk-in,In Progress,,,,October,10,
+2025-10-13,Arpit Khanna,Sneha Kapoor,HTSNKA2,Vivaan Jain,VJ_Lead1013,Walk-in,Not Converted,,,,October,10,
+2025-10-13,Riya Sharma,Karan Malhotra,HTKAMA1,Muskan Nair,MN_Lead1014,LinkedIn,Converted,2025-10-22,2025-11-01,850.0,October,10,9.0
+2025-10-14,Dev Malhotra,Neha Verma,HTNEVE2,Priyanka Pandey,PP_Lead1015,Referral,Converted,2025-10-25,2025-11-04,900.0,October,10,11.0
+2025-10-14,Priya Singh,Anjali Desai,HTANDE4,Mohit Desai,MD_Lead1016,Consultancy,Converted,2025-10-28,2025-11-07,600.0,October,10,14.0
+2025-10-14,Arpit Khanna,Pooja Nair,HTPONA4,Yash Yadav,YY_Lead1017,Company Website,Converted,2025-10-17,2025-10-27,650.0,October,10,3.0
+2025-10-14,Aman Verma,Saurabh Gupta,HTSAGU1,Sara Chatterjee,SC_Lead1018,LinkedIn,Converted,2025-10-29,2025-11-08,800.0,October,10,15.0
+2025-10-15,Arpit Khanna,Rahul Mehta,HTRAME1,Diya Menon,DM_Lead1019,Referral,Converted,2025-10-27,2025-11-06,850.0,October,10,12.0
+2025-10-15,Arpit Khanna,Pooja Nair,HTPONA4,Kritika Verma,KV_Lead1020,Walk-in,In Progress,,,,October,10,
+2025-10-15,Priya Singh,Anjali Desai,HTANDE4,Yash Arora,YA_Lead1021,LinkedIn,Not Converted,,,,October,10,
+2025-10-15,Priya Singh,Anjali Desai,HTANDE4,Pooja Malhotra,PM_Lead1022,Referral,Converted,2025-10-27,2025-11-06,600.0,October,10,12.0
+2025-10-15,Arpit Khanna,Rahul Mehta,HTRAME1,Kritika Mehta,KM_Lead1023,Company Website,Converted,2025-10-24,2025-11-03,500.0,October,10,9.0
+2025-10-16,Priya Singh,Anjali Desai,HTANDE4,Aarav Reddy,AR_Lead1024,Referral,Not Converted,,,,October,10,
+2025-10-16,Aman Verma,Saurabh Gupta,HTSAGU1,Ayush Verma,AV_Lead1025,Walk-in,Not Converted,,,,October,10,
+2025-10-16,Arpit Khanna,Rahul Mehta,HTRAME1,Ishaan Kulkarni,IK_Lead1026,LinkedIn,Converted,2025-10-20,2025-10-30,600.0,October,10,4.0
+2025-10-16,Priya Singh,Anjali Desai,HTANDE4,Ira Iyer,II_Lead1027,Naukri,Converted,2025-10-23,2025-11-02,950.0,October,10,7.0
+2025-10-17,Dev Malhotra,Neha Verma,HTNEVE2,Priyanka Chatterjee,PC_Lead1028,Referral,Converted,2025-11-01,2025-11-11,500.0,October,10,15.0
+2025-10-17,Arpit Khanna,Sneha Kapoor,HTSNKA2,Aarav Pandey,AP_Lead1029,LinkedIn,Converted,2025-10-29,2025-11-08,900.0,October,10,12.0
+2025-10-17,Priya Singh,Anjali Desai,HTANDE4,Rahul Chatterjee,RC_Lead1030,Naukri,Converted,2025-10-30,2025-11-09,700.0,October,10,13.0
+2025-10-17,Priya Singh,Anjali Desai,HTANDE4,Aisha Patel,AP_Lead1031,Consultancy,Converted,2025-10-20,2025-10-30,850.0,October,10,3.0
+2025-10-17,Arpit Khanna,Vikas Arora,HTVIAR3,Nikhil Nair,NN_Lead1032,Referral,Converted,2025-10-28,2025-11-07,750.0,October,10,11.0
+2025-10-20,Priya Singh,Anjali Desai,HTANDE4,Diya Sharma,DS_Lead1033,Walk-in,In Progress,,,,October,10,
+2025-10-20,Riya Sharma,Karan Malhotra,HTKAMA1,Priyanka Malhotra,PM_Lead1034,Consultancy,Converted,2025-10-28,2025-11-07,700.0,October,10,8.0
+2025-10-20,Priya Singh,Arjun Reddy,HTARRE1,Pooja Gupta,PG_Lead1035,Naukri,Converted,2025-10-30,2025-11-09,950.0,October,10,10.0
+2025-10-20,Priya Singh,Kavya Menon,HTKAME2,Aditya Malhotra,AM_Lead1036,Walk-in,Not Converted,,,,October,10,
+2025-10-21,Riya Sharma,Karan Malhotra,HTKAMA1,Meher Gupta,MG_Lead1037,LinkedIn,Converted,2025-10-29,2025-11-08,850.0,October,10,8.0
+2025-10-21,Priya Singh,Kavya Menon,HTKAME2,Nikhil Das,ND_Lead1038,Naukri,Converted,2025-10-25,2025-11-04,700.0,October,10,4.0
+2025-10-21,Arpit Khanna,Rahul Mehta,HTRAME1,Ritika Mehta,RM_Lead1039,LinkedIn,In Progress,,,,October,10,
+2025-10-21,Dev Malhotra,Amit Shah,HTAMSH1,Rohan Nair,RN_Lead1040,Referral,Converted,2025-10-25,2025-11-04,700.0,October,10,4.0
+2025-10-22,Priya Singh,Arjun Reddy,HTARRE1,Navya Jain,NJ_Lead1041,Referral,Converted,2025-10-31,2025-11-10,600.0,October,10,9.0
+2025-10-22,Priya Singh,Arjun Reddy,HTARRE1,Neha Menon,NM_Lead1042,Consultancy,Not Converted,,,,October,10,
+2025-10-22,Riya Sharma,Aditya Joshi,HTADJO3,Siddharth Chatterjee,SC_Lead1043,Consultancy,Converted,2025-10-31,2025-11-10,700.0,October,10,9.0
+2025-10-22,Dev Malhotra,Neha Verma,HTNEVE2,Arjun Gupta,AG_Lead1044,Referral,Converted,2025-11-05,2025-11-15,850.0,October,10,14.0
+2025-10-22,Riya Sharma,Simran Kaur,HTSIKA2,Kritika Sharma,KS_Lead1045,LinkedIn,In Progress,,,,October,10,
+2025-10-23,Priya Singh,Arjun Reddy,HTARRE1,Kunal Sharma,KS_Lead1046,Consultancy,In Progress,,,,October,10,
+2025-10-23,Priya Singh,Arjun Reddy,HTARRE1,Saanvi Tiwari,ST_Lead1047,Consultancy,Converted,2025-11-01,2025-11-11,900.0,October,10,9.0
+2025-10-23,Arpit Khanna,Sneha Kapoor,HTSNKA2,Krishna Mehta,KM_Lead1048,Consultancy,Not Converted,,,,October,10,
+2025-10-23,Arpit Khanna,Pooja Nair,HTPONA4,Tanvi Bose,TB_Lead1049,Naukri,Converted,2025-11-04,2025-11-14,700.0,October,10,12.0
+2025-10-24,Priya Singh,Kavya Menon,HTKAME2,Deepak Arora,DA_Lead1050,LinkedIn,Converted,2025-11-07,2025-11-17,850.0,October,10,14.0
+2025-10-24,Riya Sharma,Karan Malhotra,HTKAMA1,Priyanka Nair,PN_Lead1051,Referral,Converted,2025-11-01,2025-11-11,650.0,October,10,8.0
+2025-10-24,Priya Singh,Arjun Reddy,HTARRE1,Ayush Arora,AA_Lead1052,Company Website,Converted,2025-11-07,2025-11-17,500.0,October,10,14.0
+2025-10-24,Priya Singh,Anjali Desai,HTANDE4,Riya Arora,RA_Lead1053,Consultancy,Not Converted,,,,October,10,
+2025-10-24,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Gupta,NG_Lead1054,Referral,Converted,2025-10-29,2025-11-08,850.0,October,10,5.0
+2025-10-27,Aman Verma,Priya Khanna,HTPRKH2,Pooja Patel,PP_Lead1055,Referral,Converted,2025-11-09,2025-11-19,700.0,October,10,13.0
+2025-10-27,Priya Singh,Anjali Desai,HTANDE4,Siddharth Mehta,SM_Lead1056,Consultancy,Converted,2025-11-04,2025-11-14,700.0,October,10,8.0
+2025-10-27,Priya Singh,Deepak Yadav,HTDEYA3,Rahul Das,RD_Lead1057,Referral,Converted,2025-11-02,2025-11-12,900.0,October,10,6.0
+2025-10-27,Riya Sharma,Karan Malhotra,HTKAMA1,Priyanka Menon,PM_Lead1058,Company Website,Not Converted,,,,October,10,
+2025-10-28,Priya Singh,Anjali Desai,HTANDE4,Arjun Singh,AS_Lead1059,Walk-in,Not Converted,,,,October,10,
+2025-10-28,Arpit Khanna,Sneha Kapoor,HTSNKA2,Yash Khan,YK_Lead1060,Naukri,Converted,2025-11-11,2025-11-21,900.0,October,10,14.0
+2025-10-28,Riya Sharma,Karan Malhotra,HTKAMA1,Aditya Kulkarni,AK_Lead1061,Naukri,Converted,2025-11-03,2025-11-13,600.0,October,10,6.0
+2025-10-28,Arpit Khanna,Pooja Nair,HTPONA4,Diya Khan,DK_Lead1062,Naukri,Converted,2025-11-10,2025-11-20,850.0,October,10,13.0
+2025-10-28,Dev Malhotra,Neha Verma,HTNEVE2,Nikhil Sharma,NS_Lead1063,Naukri,Not Converted,,,,October,10,
+2025-10-29,Arpit Khanna,Vikas Arora,HTVIAR3,Nikhil Menon,NM_Lead1064,Naukri,Converted,2025-11-03,2025-11-13,950.0,October,10,5.0
+2025-10-29,Dev Malhotra,Amit Shah,HTAMSH1,Pooja Pandey,PP_Lead1065,LinkedIn,In Progress,,,,October,10,
+2025-10-29,Riya Sharma,Karan Malhotra,HTKAMA1,Tanya Pandey,TP_Lead1066,Referral,Converted,2025-11-03,2025-11-13,900.0,October,10,5.0
+2025-10-29,Riya Sharma,Karan Malhotra,HTKAMA1,Aisha Verma,AV_Lead1067,Referral,Converted,2025-11-08,2025-11-18,950.0,October,10,10.0
+2025-10-30,Priya Singh,Anjali Desai,HTANDE4,Neha Iyer,NI_Lead1068,Referral,Converted,2025-11-10,2025-11-20,500.0,October,10,11.0
+2025-10-30,Priya Singh,Anjali Desai,HTANDE4,Krishna Kapoor,KK_Lead1069,Consultancy,In Progress,,,,October,10,
+2025-10-30,Aman Verma,Priya Khanna,HTPRKH2,Siddharth Sharma,SS_Lead1070,Company Website,Not Converted,,,,October,10,
+2025-10-30,Riya Sharma,Aditya Joshi,HTADJO3,Aisha Yadav,AY_Lead1071,Referral,Converted,2025-11-09,2025-11-19,,October,10,10.0
+2025-10-30,Arpit Khanna,Rahul Mehta,HTRAME1,Kabir Kulkarni,KK_Lead1072,Referral,Converted,2025-11-06,2025-11-16,,October,10,7.0
+2025-10-31,Dev Malhotra,Amit Shah,HTAMSH1,Neha Joshi,NJ_Lead1073,Consultancy,Converted,2025-11-07,2025-11-17,,October,10,7.0
+2025-10-31,Priya Singh,Anjali Desai,HTANDE4,Aditya Verma,AV_Lead1074,LinkedIn,Converted,2025-11-11,2025-11-21,,October,10,11.0
+2025-10-31,Aman Verma,Nitin Agarwal,HTNIAG3,Myra Singh,MS_Lead1075,Company Website,Converted,2025-11-10,2025-11-20,,October,10,10.0
+2025-10-31,Aman Verma,Priya Khanna,HTPRKH2,Sai Gupta,SG_Lead1076,Consultancy,Converted,2025-11-08,2025-11-18,,October,10,8.0
+2025-11-03,Riya Sharma,Karan Malhotra,HTKAMA1,Deepak Verma,DV_Lead1077,LinkedIn,Converted,2025-11-16,2025-11-26,,November,11,13.0
+2025-11-03,Arpit Khanna,Pooja Nair,HTPONA4,Kunal Arora,KA_Lead1078,Company Website,Converted,2025-11-18,2025-11-28,,November,11,15.0
+2025-11-03,Dev Malhotra,Rohit Bansal,HTROBA3,Mohit Saxena,MS_Lead1079,Consultancy,Converted,2025-11-18,2025-11-28,,November,11,15.0
+2025-03-11,Priya Singh,Anjali Desai,HTANDE4,Harsh Malhotra,HM_Lead1080,Referral,Converted,2025-11-09,2025-11-19,,March,3,243.0
+2025-11-03,Riya Sharma,Simran Kaur,HTSIKA2,Kabir Pandey,KP_Lead1081,LinkedIn,Converted,2025-11-16,2025-11-26,,November,11,13.0
+2025-11-04,Arpit Khanna,Pooja Nair,HTPONA4,Navya Malhotra,NM_Lead1082,Consultancy,In Progress,,,,November,11,
+2025-11-04,Riya Sharma,Karan Malhotra,HTKAMA1,Aisha Khan,AK_Lead1083,LinkedIn,Converted,2025-11-10,2025-11-20,,November,11,6.0
+2025-11-04,Dev Malhotra,Amit Shah,HTAMSH1,Neha Verma,NV_Lead1084,LinkedIn,Converted,2025-11-09,2025-11-19,,November,11,5.0
+2025-11-04,Aman Verma,Priya Khanna,HTPRKH2,Meher Chatterjee,MC_Lead1085,Referral,Converted,2025-11-15,2025-11-25,,November,11,11.0
+2025-05-11,Dev Malhotra,Rohit Bansal,HTROBA3,Aarav Kulkarni,AK_Lead1086,Consultancy,Not Converted,,,,May,5,
+2025-11-05,Riya Sharma,Simran Kaur,HTSIKA2,Varun Yadav,VY_Lead1087,Company Website,Not Converted,,,,November,11,
+2025-11-05,Arpit Khanna,Rahul Mehta,HTRAME1,Saanvi Malhotra,SM_Lead1088,Naukri,Converted,2025-11-09,2025-11-19,,November,11,4.0
+2025-11-05,Riya Sharma,Karan Malhotra,HTKAMA1,Rahul Nair,RN_Lead1089,LinkedIn,Converted,2025-11-19,2025-11-29,,November,11,14.0
+2025-11-05,Aman Verma,Saurabh Gupta,HTSAGU1,Myra Arora,MA_Lead1090,Consultancy,Converted,2025-11-14,2025-11-24,,November,11,9.0
+2025-11-06,Arpit Khanna,Pooja Nair,HTPONA4,Siddharth Khan,SK_Lead1091,LinkedIn,Not Converted,,,,November,11,
+2025-06-11,Riya Sharma,Simran Kaur,HTSIKA2,Aisha Kulkarni,AK_Lead1092,Referral,Converted,2025-11-16,2025-11-26,,June,6,158.0
+2025-11-06,Priya Singh,Anjali Desai,HTANDE4,Sai Joshi,SJ_Lead1093,Walk-in,Not Converted,,,,November,11,
+2025-11-06,Arpit Khanna,Vikas Arora,HTVIAR3,Harsh Gupta,HG_Lead1094,Company Website,Converted,2025-11-12,2025-11-22,,November,11,6.0
+2025-11-07,Arpit Khanna,Rahul Mehta,HTRAME1,Nikhil Khan,NK_Lead1095,Naukri,Converted,2025-11-14,2025-11-24,,November,11,7.0
+2025-11-07,Dev Malhotra,Amit Shah,HTAMSH1,Krishna Desai,KD_Lead1096,Referral,In Progress,,,,November,11,
+2025-11-07,Priya Singh,Anjali Desai,HTANDE4,Harsh Pandey,HP_Lead1097,Company Website,Converted,2025-11-18,2025-11-28,,November,11,11.0
+2025-07-11,Aman Verma,Priya Khanna,HTPRKH2,Pooja Iyer,PI_Lead1098,Walk-in,Not Converted,,,,July,7,
+2025-11-07,Priya Singh,Anjali Desai,HTANDE4,Krishna Das,KD_Lead1099,Naukri,In Progress,,,,November,11,
+2025-11-10,Riya Sharma,Simran Kaur,HTSIKA2,Rohan Verma,RV_Lead1100,Company Website,Converted,2025-11-24,2025-12-04,,November,11,14.0
