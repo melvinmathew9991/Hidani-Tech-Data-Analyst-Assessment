@@ -75,21 +75,77 @@ df = load_data()
 
 st.title("📊 Hidani Tech Sales Dashboard")
 
+st.sidebar.header("Dashboard Filters")
+
+month_values = sorted({int(x) for x in df["Month_Number"].dropna().astype(int).unique()})
+month_labels = {1:"January",2:"February",3:"March",4:"April",5:"May",6:"June",7:"July",8:"August",9:"September",10:"October",11:"November",12:"December"}
+
+selected_month = st.sidebar.selectbox(
+    "Month",
+    ["All"] + month_values,
+    format_func=lambda x: "All" if x == "All" else month_labels.get(int(x), f"Month {x}")
+)
+
+selected_outcome = st.sidebar.selectbox(
+    "Outcome",
+    ["All"] + sorted(df["Outcome"].dropna().astype(str).unique().tolist())
+)
+
+selected_source = st.sidebar.selectbox(
+    "Lead Source",
+    ["All"] + sorted(df["Lead_Source"].dropna().astype(str).unique().tolist())
+)
+
+selected_associate = st.sidebar.selectbox(
+    "Associate",
+    ["All"] + sorted(df["Associate_Name"].dropna().astype(str).unique().tolist())
+)
+
+st.sidebar.caption("Select one or more values to explore the data interactively.")
+
+filtered_df = df.copy()
+
+if selected_month != "All":
+    filtered_df = filtered_df[filtered_df["Month_Number"] == int(selected_month)]
+
+if selected_outcome != "All":
+    filtered_df = filtered_df[filtered_df["Outcome"] == selected_outcome]
+
+if selected_source != "All":
+    filtered_df = filtered_df[filtered_df["Lead_Source"] == selected_source]
+
+if selected_associate != "All":
+    filtered_df = filtered_df[filtered_df["Associate_Name"] == selected_associate]
+
+if filtered_df.empty:
+    st.info("No matching records for the current selection. Reset the filters to view the full dashboard.")
+    st.divider()
+    st.stop()
+
 st.divider()
 
 # =====================================================
 # KPIs
 # =====================================================
 
-total_leads = len(df)
+total_leads = len(filtered_df)
 
-converted = (df["Outcome"]=="Converted").sum()
+converted = (filtered_df["Outcome"]=="Converted").sum()
 
 conversion_rate = round(converted/total_leads*100,2)
 
-revenue = df["Amount"].fillna(0).sum()
+revenue = filtered_df["Amount"].fillna(0).sum()
 
-k1,k2,k3,k4 = st.columns(4)
+converted_df = filtered_df[filtered_df["Outcome"]=="Converted"].copy()
+
+avg_conversion_time = round(
+    (converted_df["Conversion_Date"] - converted_df["Date"]).dt.days.mean(),
+    2
+)
+
+avg_revenue_per_lead = round(revenue / total_leads, 2)
+
+k1,k2,k3,k4,k5 = st.columns(5)
 
 k1.metric("📌 Total Leads",f"{total_leads:,}")
 
@@ -97,7 +153,9 @@ k2.metric("✅ Converted",f"{converted:,}")
 
 k3.metric("📈 Conversion Rate",f"{conversion_rate}%")
 
-k4.metric("💰 Revenue",f"₹{revenue:,.0f}")
+k4.metric("⏱️ Avg Conversion Time",f"{avg_conversion_time} days")
+
+k5.metric("💰 Avg Revenue/Lead",f"₹{avg_revenue_per_lead:,.0f}")
 
 st.divider()
 
@@ -106,29 +164,26 @@ st.divider()
 # =====================================================
 
 monthly_conversion = (
-    df[df["Outcome"]=="Converted"]
-    .groupby("Month_Number")
+    converted_df.groupby("Month_Number")
     .size()
     .reset_index(name="Converted Leads")
 )
 
 monthly_revenue = (
-    df.groupby("Month_Number")["Amount"]
+    filtered_df.groupby("Month_Number")["Amount"]
     .sum()
     .reset_index()
 )
 
 lead_source = (
-    df[df["Outcome"]=="Converted"]
-    .groupby("Lead_Source")
+    converted_df.groupby("Lead_Source")
     .size()
     .reset_index(name="Conversions")
     .sort_values("Conversions",ascending=False)
 )
 
 associate = (
-    df[df["Outcome"]=="Converted"]
-    .groupby("Associate_Name")
+    converted_df.groupby("Associate_Name")
     .size()
     .reset_index(name="Conversions")
     .sort_values("Conversions",ascending=False)
@@ -273,9 +328,9 @@ st.divider()
 # Insights
 # =====================================================
 
-best_source = lead_source.iloc[0]["Lead_Source"]
+best_source = lead_source.iloc[0]["Lead_Source"] if not lead_source.empty else "No converted leads"
 
-best_associate = associate.iloc[0]["Associate_Name"]
+best_associate = associate.iloc[0]["Associate_Name"] if not associate.empty else "No converted leads"
 
 a,b,c = st.columns(3)
 
